@@ -8,8 +8,10 @@ import { initials, useSession } from "@/lib/session";
 export type NavId = "review" | "passports" | "admin";
 
 /** Review / Passports / Admin. `slug` picks which part Review and Passports open. */
+const LIVE_INGEST_URL = "http://localhost:8877";
+
 export function SideNav({ current, slug }: { current: NavId; slug: string }) {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const items: { id: NavId; href: string; label: string }[] = [
     { id: "review", href: `/${slug}`, label: t.nav.review },
     { id: "passports", href: `/passport/${slug}`, label: t.nav.passports },
@@ -27,6 +29,14 @@ export function SideNav({ current, slug }: { current: NavId; slug: string }) {
           {item.label}
         </a>
       ))}
+      {/* The teammate's Flask app (backend/app.py), run locally on port 8877. */}
+      <a className="side-nav-link" href={LIVE_INGEST_URL} target="_blank" rel="noreferrer">
+        {lang === "fr" ? "Ingestion en direct (IA)" : "Live ingest (AI)"}{" "}
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true">
+          <path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6" />
+        </svg>
+        <span className="sr-only">{lang === "fr" ? "(s’ouvre dans un nouvel onglet)" : "(opens in a new tab)"}</span>
+      </a>
     </nav>
   );
 }
