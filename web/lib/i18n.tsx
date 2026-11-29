@@ -69,7 +69,6 @@ const en = {
   noConflict: "No conflict",
   stepSign: "Sign & publish passport",
   passport: "Preview product passport",
-  nextBuild: "Next build",
   question: (part: string) => `Can ${part} ship duty-free under CUSMA?`,
   languageLabel: "Interface language",
 
@@ -162,6 +161,39 @@ const en = {
   evidenceDesc: "Every value, its status, and the page or cell it came from.",
   evidenceNote: "",
 
+  scanPassport: "Scan to open on a phone",
+  qrLabel: "QR code for the product passport",
+
+  pp: {
+    label: "Digital Product Passport",
+    status: (confirmed: number, total: number) => `Draft · ${confirmed} of ${total} fields backed by documents`,
+    product: "Product",
+    maker: "Maker",
+    hsCode: "HS code",
+    customerPn: "Customer part no.",
+    pending: "Pending confirmation",
+    hsPendingWhy: (codes: string) =>
+      `The documents use different codes (${codes}). A person at Avonbrook has to confirm one.`,
+    hsConfirmedBy: (name: string) => `Confirmed by ${name} (saved on this device).`,
+    hsConfirmedReview: "Every document that states it agrees.",
+    materials: "Materials & origin",
+    beingVerified: "Being verified",
+    whyVerifying: "Why it’s being verified",
+    missingProof: (items: string) => `No ${items} on file yet.`,
+    whereFrom: "Where this comes from",
+    tapHint: "Tap any line to open the document and page it was read from.",
+    example: (label: string, doc: string, page: string) => `e.g. ${label} → ${doc}, ${page}`,
+    page: (n: number) => `p. ${n}`,
+    cell: (sheet: string, cell: string) => `sheet ${sheet}, cell ${cell}`,
+    quoted: "Quoted from the document",
+    openPage: "Open full page",
+    moreSources: (n: number) => `${n} more ${plural(n, "source", "sources")}`,
+    noSource: "No document supplies this yet.",
+    footer: (date: string) =>
+      `Data owned by Avonbrook Precision Works. Generated ${date} from the evidence review. Not a customs ruling.`,
+    toDesk: "Open the review desk",
+  },
+
   email: {
     subject: (part: string) => `Origin documentation request for ${part}`,
     body: (supplier: string, part: string, lines: string) =>
@@ -184,7 +216,6 @@ const fr: Strings = {
   noConflict: "Aucun conflit",
   stepSign: "Signer et publier le passeport",
   passport: "Aperçu du passeport produit",
-  nextBuild: "Prochaine version",
   question: (part) => `${part} peut-il être expédié en franchise sous l’ACEUM ?`,
   languageLabel: "Langue de l’interface",
 
@@ -280,6 +311,39 @@ const fr: Strings = {
   evidenceNote:
     "Les noms de champs, les valeurs et les notes proviennent des documents et du pipeline; ils ne sont pas traduits.",
 
+  scanPassport: "Scannez pour l’ouvrir sur un téléphone",
+  qrLabel: "Code QR du passeport produit",
+
+  pp: {
+    label: "Passeport numérique de produit",
+    status: (confirmed, total) => `Brouillon · ${confirmed} champs sur ${total} appuyés par des documents`,
+    product: "Produit",
+    maker: "Fabricant",
+    hsCode: "Code SH",
+    customerPn: "N° de pièce client",
+    pending: "Confirmation en attente",
+    hsPendingWhy: (codes) =>
+      `Les documents utilisent des codes différents (${codes}). Une personne chez Avonbrook doit en confirmer un.`,
+    hsConfirmedBy: (name) => `Confirmé par ${name} (enregistré sur cet appareil).`,
+    hsConfirmedReview: "Tous les documents qui l’indiquent concordent.",
+    materials: "Matériaux et origine",
+    beingVerified: "En cours de vérification",
+    whyVerifying: "Pourquoi c’est en vérification",
+    missingProof: (items) => `Aucun(e) ${items} au dossier pour l’instant.`,
+    whereFrom: "D’où viennent ces données",
+    tapHint: "Touchez une ligne pour ouvrir le document et la page d’où elle a été lue.",
+    example: (label, doc, page) => `p. ex. ${label} → ${doc}, ${page}`,
+    page: (n) => `p. ${n}`,
+    cell: (sheet, cell) => `feuille ${sheet}, cellule ${cell}`,
+    quoted: "Extrait du document",
+    openPage: "Ouvrir la page complète",
+    moreSources: (n) => `${n} ${plural(n, "autre source", "autres sources")}`,
+    noSource: "Aucun document ne le fournit pour l’instant.",
+    footer: (date) =>
+      `Données appartenant à Avonbrook Precision Works. Générées le ${date} à partir de la revue des preuves. Ceci n’est pas une décision douanière.`,
+    toDesk: "Ouvrir le bureau de revue",
+  },
+
   email: {
     subject: (part) => `Demande de documents d’origine pour ${part}`,
     body: (supplier, part, lines) =>
@@ -296,6 +360,14 @@ export function shortDate(value: string, lang: Lang): string {
   const month = MONTHS[lang][Number(match[1]) - 1];
   const day = String(Number(match[2]));
   return lang === "fr" ? `${day} ${month}` : `${month} ${day}`;
+}
+
+/** `2026-11-28T03:48:39` -> `Nov 28, 2026` / `28 nov. 2026`. */
+export function longDate(value: string, lang: Lang): string {
+  const year = /^(\d{4})-/.exec(value)?.[1];
+  const short = shortDate(value, lang);
+  if (!year || short === value) return value;
+  return lang === "fr" ? `${short} ${year}` : `${short}, ${year}`;
 }
 
 export function countryLabel(code: string, lang: Lang): string {

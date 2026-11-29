@@ -13,7 +13,7 @@ function SignInScreen() {
   return (
     <div className="signin">
       <div className="signin-lang">
-        <LangToggle />
+        <LangToggle tone="dark" />
       </div>
 
       <main className="signin-card">

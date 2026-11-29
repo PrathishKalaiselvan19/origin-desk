@@ -2,6 +2,7 @@
 
 import { useRouter } from "next/navigation";
 
+import QrCode from "@/components/QrCode";
 import { useLang } from "@/lib/i18n";
 import { initials, useSession } from "@/lib/session";
 
@@ -48,6 +49,8 @@ export default function Sidebar({ parts, part, description, steps }: SidebarProp
   const { t } = useLang();
   const { user, signOut } = useSession();
   const isApprover = user?.role === "approver";
+  const slug = parts.find((entry) => entry.part === part)?.slug;
+  const passportPath = slug ? `/passport/${slug}` : null;
 
   return (
     <aside className="side">
@@ -93,18 +96,23 @@ export default function Sidebar({ parts, part, description, steps }: SidebarProp
         ))}
       </ol>
 
-      <span className="side-passport" aria-disabled="true">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-          <rect x="3" y="3" width="7" height="7" />
-          <rect x="14" y="3" width="7" height="7" />
-          <rect x="3" y="14" width="7" height="7" />
-          <path d="M14 14h3v3h-3zM20 14v7h-6" />
-        </svg>
-        <span className="side-passport-text">
-          {t.passport}
-          <span className="side-tag">{t.nextBuild}</span>
-        </span>
-      </span>
+      {passportPath ? (
+        <div className="side-passport">
+          <a className="side-passport-link" href={passportPath} target="_blank" rel="noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="7" />
+              <rect x="14" y="3" width="7" height="7" />
+              <rect x="3" y="14" width="7" height="7" />
+              <path d="M14 14h3v3h-3zM20 14v7h-6" />
+            </svg>
+            <span className="side-passport-text">
+              {t.passport}
+              <span className="side-passport-sub">{t.scanPassport}</span>
+            </span>
+          </a>
+          <QrCode path={passportPath} label={t.qrLabel} size={72} />
+        </div>
+      ) : null}
 
       {user ? (
         <div className="side-user">

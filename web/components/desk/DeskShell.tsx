@@ -1,8 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
-
-import { useApprovals } from "@/lib/approvals";
+import { chosenBy, useApprovals, useHsChoice } from "@/lib/approvals";
 import type { DeskModel } from "@/lib/desk";
 import { useLang } from "@/lib/i18n";
 import { useSession } from "@/lib/session";
@@ -23,35 +21,6 @@ interface DeskShellProps {
   children: React.ReactNode;
 }
 
-/** The officer's HS pick, kept per part in this browser only. */
-function useHsChoice(part: string, valid: readonly string[]) {
-  const key = `origin-desk:hs:${part}`;
-  const [chosen, setChosen] = useState<string | null>(null);
-
-  useEffect(() => {
-    try {
-      const saved = window.localStorage.getItem(key);
-      setChosen(saved && valid.includes(saved) ? saved : null);
-    } catch {
-      setChosen(null);
-    }
-    // `valid` is derived from static data for this part.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [key]);
-
-  const choose = (code: string | null) => {
-    setChosen(code);
-    try {
-      if (code) window.localStorage.setItem(key, code);
-      else window.localStorage.removeItem(key);
-    } catch {
-      /* kept for this visit only */
-    }
-  };
-
-  return [chosen, choose] as const;
-}
-
 export default function DeskShell({ model, parts, fileCount, children }: DeskShellProps) {
   const { t } = useLang();
   const { user, canApprove } = useSession();
@@ -61,9 +30,7 @@ export default function DeskShell({ model, parts, fileCount, children }: DeskShe
     model.hs?.options.map((option) => option.code) ?? [],
   );
 
-  // Who made the standing HS choice: the latest HS entry, if it set this code.
-  const lastHs = [...entries].reverse().find((entry) => entry.action === "hs_set" || entry.action === "hs_cleared");
-  const hsChosenBy = lastHs && lastHs.action === "hs_set" && lastHs.code === hsChosen ? lastHs.name : null;
+  const hsChosenBy = chosenBy(entries, hsChosen)?.name ?? null;
 
   const chooseHs = (code: string | null) => {
     // Read-only users cannot decide, even if a disabled button were bypassed.

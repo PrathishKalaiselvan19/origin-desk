@@ -1,0 +1,399 @@
+/* ==========================================================================
+   Public product passport — mobile first; centred column on wider screens.
+   Tokens live in globals.css :root.
+   ========================================================================== */
+
+.pp {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+}
+
+.pp-inner {
+  width: 100%;
+  max-width: 560px;
+  margin: 0 auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* ---------- header ---------- */
+
+.pp-head {
+  background: var(--brand);
+  color: #ffffff;
+}
+
+.pp-head-inner {
+  padding-top: 20px;
+  padding-bottom: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pp-topline {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pp-kicker {
+  flex: 1;
+  font-size: 13px;
+  color: var(--brand-ink-3);
+}
+
+.pp-titles {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pp-title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.pp-part {
+  font-family: var(--mono);
+  font-size: 14px;
+  color: var(--brand-ink-2);
+}
+
+.pp-status {
+  align-self: flex-start;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 2px;
+  background: var(--brand-2);
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.pp-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 4px;
+  flex: none;
+  background: var(--accent);
+}
+
+/* ---------- body ---------- */
+
+.pp-body {
+  flex: 1;
+  padding-top: 18px;
+  padding-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pp-card {
+  background: var(--panel);
+  border: 1px solid var(--line-strong);
+  border-radius: 4px;
+}
+
+.pp-card--pad {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pp-card-title {
+  margin: 0;
+  padding: 14px 16px 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-3);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.pp-card-title--flush {
+  padding: 0;
+}
+
+.pp-lines {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.pp-line + .pp-line {
+  border-top: 1px solid var(--line);
+}
+
+.pp-row {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 12px 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.pp-row:hover {
+  background: #fbf9fe;
+}
+
+.pp-row:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: -2px;
+}
+
+.pp-label {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  color: var(--ink-2);
+}
+
+.pp-value {
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+}
+
+.pp-strong {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.pp-label .pp-strong {
+  overflow-wrap: anywhere;
+}
+
+.pp-sub {
+  font-size: 13px;
+  color: var(--ink-2);
+}
+
+.pp-key {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--ink-3);
+}
+
+.pp-mono {
+  font-family: var(--mono);
+}
+
+.pp-country {
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+
+.pp-pending {
+  color: var(--bad);
+  font-weight: 700;
+}
+
+.pp-chev {
+  flex: none;
+  color: var(--ink-3);
+  transition: transform 120ms ease;
+}
+
+.pp-row[aria-expanded="true"] .pp-chev {
+  transform: rotate(90deg);
+}
+
+/* ---------- opened source ---------- */
+
+.pp-panel {
+  padding: 4px 16px 16px;
+  background: var(--panel-2);
+  border-top: 1px solid var(--line);
+}
+
+.pp-note {
+  margin: 12px 0 0;
+  padding: 10px 12px;
+  border-left: 3px solid var(--accent);
+  background: var(--panel);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
+.pp-note-title {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.pp-source {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pp-source-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+  font-size: 14px;
+}
+
+.pp-doctype {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--brand);
+}
+
+.pp-file {
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.pp-where {
+  font-size: 13px;
+  color: var(--ink-3);
+}
+
+.pp-shot {
+  margin: 0;
+}
+
+.pp-shot-frame {
+  position: relative;
+  border: 1px solid var(--line-strong);
+  border-radius: 3px;
+  background: #ffffff;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.pp-shot-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.pp-shot-box {
+  position: absolute;
+  pointer-events: none;
+  background: var(--accent-wash);
+  outline: 2px solid var(--accent);
+}
+
+.pp-shot figcaption {
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.pp-quoted {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.pp-quote {
+  margin: 0;
+  padding: 8px 12px;
+  border-left: 3px solid var(--line-hover);
+  background: var(--panel);
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.pp-more summary {
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--brand);
+}
+
+.pp-more ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  font-size: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  overflow-wrap: anywhere;
+}
+
+.pp-nosource {
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+
+.pp-hint {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.pp-example {
+  margin: 0;
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  font-size: 13px;
+  color: var(--ink-2);
+  overflow-wrap: anywhere;
+}
+
+.pp-example svg {
+  flex: none;
+  margin-top: 2px;
+  color: var(--brand);
+}
+
+/* ---------- footer ---------- */
+
+.pp-foot {
+  padding-top: 16px;
+  padding-bottom: 28px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border-top: 1px solid var(--line-strong);
+}
+
+.pp-foot-text {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+
+.pp-desk-link {
+  font-weight: 700;
+  text-underline-offset: 3px;
+}

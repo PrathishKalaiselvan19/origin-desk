@@ -205,35 +205,65 @@ a.step-link:hover .step-label {
   padding: 14px;
   border-radius: 4px;
   background: var(--brand-2);
-  color: var(--brand-ink-2);
   display: flex;
   align-items: center;
-  gap: 10px;
-  font-size: 14px;
-  cursor: not-allowed;
+  gap: 12px;
 }
 
-.side-passport svg {
+.side-passport-link {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+.side-passport-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.side-passport-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.side-passport-link svg {
   color: var(--accent);
   flex: none;
+  margin-top: 1px;
 }
 
 .side-passport-text {
-  flex: 1;
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: 6px;
+  gap: 4px;
 }
 
-.side-tag {
-  font-size: 11px;
-  font-weight: 700;
-  padding: 2px 6px;
-  border-radius: 2px;
-  border: 1px solid var(--brand-line);
+.side-passport-sub {
+  font-size: 12px;
+  font-weight: 400;
   color: var(--brand-ink-3);
-  white-space: nowrap;
+}
+
+/* QR codes (sidebar and passport footer) */
+
+.qr {
+  display: inline-block;
+  flex: none;
+  background: #ffffff;
+  border: 1px solid var(--line-strong);
+  line-height: 0;
+}
+
+.qr svg {
+  display: block;
 }
 
 /* ---------- header ---------- */
@@ -1045,18 +1075,22 @@ a.step-link:hover .step-label {
   right: 20px;
 }
 
-.signin-lang .lang {
+.lang--dark {
   background: var(--brand-2);
   border-color: var(--brand-line);
 }
 
-.signin-lang .lang-btn {
+.lang--dark .lang-btn {
   color: var(--brand-ink-2);
 }
 
-.signin-lang .lang-btn[aria-pressed="true"] {
+.lang--dark .lang-btn[aria-pressed="true"] {
   background: #ffffff;
   color: var(--brand);
+}
+
+.lang--dark .lang-btn:focus-visible {
+  outline-color: var(--accent);
 }
 
 .signin-card {

@@ -45,6 +45,43 @@ function read(part: string): ApprovalEntry[] {
   }
 }
 
+/**
+ * The approver's standing HS pick for a part, kept in this browser only.
+ * Read by the desk (to decide) and by the passport (to display).
+ */
+export function useHsChoice(part: string, valid: readonly string[]) {
+  const key = `origin-desk:hs:${part}`;
+  const validKey = valid.join("|");
+  const [chosen, setChosen] = useState<string | null>(null);
+
+  useEffect(() => {
+    try {
+      const saved = window.localStorage.getItem(key);
+      setChosen(saved && validKey.split("|").includes(saved) ? saved : null);
+    } catch {
+      setChosen(null);
+    }
+  }, [key, validKey]);
+
+  const choose = (code: string | null) => {
+    setChosen(code);
+    try {
+      if (code) window.localStorage.setItem(key, code);
+      else window.localStorage.removeItem(key);
+    } catch {
+      /* kept for this visit only */
+    }
+  };
+
+  return [chosen, choose] as const;
+}
+
+/** Who made the standing HS choice: the latest HS entry, if it set this code. */
+export function chosenBy(entries: readonly ApprovalEntry[], code: string | null): ApprovalEntry | null {
+  const last = [...entries].reverse().find((entry) => entry.action === "hs_set" || entry.action === "hs_cleared");
+  return last && last.action === "hs_set" && last.code === code ? last : null;
+}
+
 export function useApprovals(part: string) {
   const [entries, setEntries] = useState<ApprovalEntry[]>([]);
 
