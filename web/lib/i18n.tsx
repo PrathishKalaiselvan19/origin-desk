@@ -1,0 +1,355 @@
+"use client";
+
+import { createContext, useContext, useEffect, useState } from "react";
+
+/**
+ * English / French interface text for the desk.
+ *
+ * Only the interface is translated. Values, notes and quotes come from the
+ * documents and are shown exactly as extracted — French documents stay French,
+ * English stays English.
+ */
+
+export type Lang = "en" | "fr";
+
+const MONTHS: Record<Lang, string[]> = {
+  en: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+  fr: ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."],
+};
+
+const COUNTRIES: Record<Lang, Record<string, string>> = {
+  en: { CA: "Canada", US: "USA", MX: "Mexico", TW: "Taiwan", CN: "China", DE: "Germany", FR: "France" },
+  fr: { CA: "Canada", US: "États-Unis", MX: "Mexique", TW: "Taïwan", CN: "Chine", DE: "Allemagne", FR: "France" },
+};
+
+/** Public tariff-heading descriptions for the codes the documents use. */
+const HS_HEADINGS: Record<Lang, Record<string, string>> = {
+  en: {
+    "7326.90": "Other articles of iron or steel.",
+    "8431.39": "Parts of lifting, handling, loading or unloading machinery (heading 84.28).",
+  },
+  fr: {
+    "7326.90": "Autres ouvrages en fer ou en acier.",
+    "8431.39":
+      "Parties de machines de levage, de manutention, de chargement ou de déchargement (no 84.28).",
+  },
+};
+
+const MISSING_ITEMS: Record<Lang, Record<string, string>> = {
+  en: {
+    evidence_on_file: "origin evidence",
+    origin: "a proven country of origin",
+    melt_cast: "melt / cast country",
+    supplier_cusma_cert: "CUSMA certificate",
+    input_description: "description",
+    supplier: "supplier",
+  },
+  fr: {
+    evidence_on_file: "preuve d’origine",
+    origin: "un pays d’origine prouvé",
+    melt_cast: "pays de fusion / coulée",
+    supplier_cusma_cert: "certificat ACEUM",
+    input_description: "description",
+    supplier: "fournisseur",
+  },
+};
+
+const plural = (n: number, one: string, many: string) => (n === 1 ? one : many);
+
+const en = {
+  product: "Product",
+  stepDocs: (n: number) => `Documents read · ${n}`,
+  stepInputs: "Check inputs",
+  needProof: (n: number) => `${n} ${plural(n, "needs", "need")} proof`,
+  allProven: "All proven",
+  stepHs: "Confirm HS code",
+  oneSuggestion: "1 suggestion",
+  codesFound: (n: number) => `${n} codes found`,
+  confirmedCode: (code: string) => `Confirmed ${code}`,
+  noConflict: "No conflict",
+  stepSign: "Sign & publish passport",
+  passport: "Preview product passport",
+  nextBuild: "Next build",
+  question: (part: string) => `Can ${part} ship duty-free under CUSMA?`,
+  languageLabel: "Interface language",
+
+  dropTitle: "Drop documents here",
+  dropBody:
+    "Invoices, mill certificates, POs, supplier declarations, EDI, photos. PDF, Excel, Word, email. English or French. Files stay on this computer; nothing is uploaded.",
+  dropActive: "Release to add these files",
+  choose: "Choose files",
+  dropStatus: (n: number, date: string) => `${n} files read · last run ${date}`,
+  queueTitle: (n: number) => `${n} new ${plural(n, "file", "files")} waiting`,
+  queued: "Queued for the next pipeline run",
+  clear: "Clear",
+
+  answerLabel: "Answer today",
+  notYet: "NOT YET",
+  ready: "READY FOR SIGN-OFF",
+  fixN: (n: number) => `Fix the ${n} ${plural(n, "item", "items")} below and this can go to sign-off.`,
+  readyText: "Every open decision is made. A person still signs the certificate.",
+  inputsCard: "Inputs with origin proof",
+  inputsCaption: "Amber share: inputs we can’t prove yet",
+  fieldsCard: "Fields backed by documents",
+  fieldsCaption: "Each one links to the document it came from",
+
+  todoTitle: (n: number) => `Your to-do · ${n}`,
+  supplierTitle: (s: string) => `Get origin proof from ${s}`,
+  supplierDetail: (inputs: string, items: string) => `${inputs}: no ${items} on file.`,
+  draftEmail: "Draft request email",
+  review: "Review",
+  done: "Done",
+  allDone: "Nothing left to decide.",
+  hsTaskTitle: "Confirm the HS code",
+  hsTaskDetail: (codes: string) => `Your documents use different codes (${codes}). We suggest one below.`,
+  hsTaskDone: (code: string, name: string | null) => (name ? `${name} chose ${code}.` : `Chosen: ${code}.`),
+  fieldTask: {
+    steel_melt_pour_country: {
+      title: "Check where the steel was melted",
+      detail: (v: string) => `Sources name more than one country: ${v}.`,
+    },
+    origin_criterion: {
+      title: "Back up the origin criterion",
+      detail: (v: string) =>
+        `The certificate claims criterion ${v}, but no cost roll-up or rule analysis is on file.`,
+    },
+  } as Record<string, { title: string; detail: (v: string) => string }>,
+  fieldTaskFallback: (label: string) => `Review: ${label}`,
+
+  inputsTitle: (part: string, n: number) => `What goes into ${part} · ${n} inputs`,
+  colInput: "Input",
+  colSupplier: "Supplier",
+  colMadeIn: "Made in",
+  colEvidence: "Evidence on file",
+  colProof: "Proof",
+  proof: { proven: "Proven", gaps: "Gaps", none: "Missing" },
+  outsideCusma: "outside CUSMA",
+  unknown: "Unknown",
+
+  hsTitle: "HS code · we suggest, you decide",
+  hsChecked: (n: number) => `${n} documents checked`,
+  suggested: "SUGGESTED",
+  suggestedWhy: (n: number, m: number) => `${n} of ${m} documents use this code`,
+  foundIn: "Found in",
+  confirm: (code: string) => `Confirm ${code}`,
+  use: (code: string) => `Use ${code}`,
+  disclaimer: "Not a customs ruling. Your choice is logged with your name, in this browser only.",
+  chosen: (code: string, name: string | null) => (name ? `${name} chose ${code}.` : `Chosen: ${code}.`),
+  undo: "Undo",
+  seeSources: (n: number) => `See all ${n} sources`,
+  readOnly: "You’re signed in as a viewer, so decisions are read-only.",
+
+  signInTitle: "Sign in to Origin Desk",
+  signInBody: "Choose who you are. Decisions are logged under this name.",
+  demoNote: "Demo sign-in: no password, no server. Your choice is kept in this browser.",
+  roleApprover: "Approver",
+  roleViewer: "Read-only",
+  approverDesc: "Can confirm and accept decisions. Each one is logged with this name.",
+  viewerDesc: "Can see every field and source, but can’t confirm or accept anything.",
+  viewerName: "Viewer",
+  signOut: "Sign out",
+
+  approvalsTitle: (n: number) => `Approvals log · ${n}`,
+  approvalsEmpty: "No decisions recorded yet.",
+  approvalsNote: "Kept in this browser only. Undoing a decision adds an entry; nothing is erased.",
+  colWhen: "When",
+  colWho: "Who",
+  colDecision: "Decision",
+  logHsSet: (code: string) => `Set HS code to ${code}`,
+  logHsCleared: (code: string) => `Undid HS code ${code}`,
+
+  evidenceTitle: (n: number) => `All fields and their sources · ${n}`,
+  evidenceDesc: "Every value, its status, and the page or cell it came from.",
+  evidenceNote: "",
+
+  email: {
+    subject: (part: string) => `Origin documentation request for ${part}`,
+    body: (supplier: string, part: string, lines: string) =>
+      `Hello ${supplier} team,\n\nWe are preparing a CUSMA certification of origin for ${part}. For the items below, we do not yet have origin documentation on file:\n\n${lines}\n\nCould you send a supplier declaration or certificate of origin for these items, including the melt / cast country where it applies?\n\nThank you,\nAvonbrook Precision Works`,
+  },
+};
+
+export type Strings = typeof en;
+
+const fr: Strings = {
+  product: "Produit",
+  stepDocs: (n) => `Documents lus · ${n}`,
+  stepInputs: "Vérifier les intrants",
+  needProof: (n) => `${n} à prouver`,
+  allProven: "Tous prouvés",
+  stepHs: "Confirmer le code SH",
+  oneSuggestion: "1 suggestion",
+  codesFound: (n) => `${n} codes trouvés`,
+  confirmedCode: (code) => `Confirmé ${code}`,
+  noConflict: "Aucun conflit",
+  stepSign: "Signer et publier le passeport",
+  passport: "Aperçu du passeport produit",
+  nextBuild: "Prochaine version",
+  question: (part) => `${part} peut-il être expédié en franchise sous l’ACEUM ?`,
+  languageLabel: "Langue de l’interface",
+
+  dropTitle: "Déposez vos documents ici",
+  dropBody:
+    "Factures, certificats d’usine, bons de commande, déclarations de fournisseurs, EDI, photos. PDF, Excel, Word, courriel. En anglais ou en français. Les fichiers restent sur cet ordinateur; rien n’est téléversé.",
+  dropActive: "Relâchez pour ajouter ces fichiers",
+  choose: "Choisir des fichiers",
+  dropStatus: (n, date) => `${n} fichiers lus · dernière analyse ${date}`,
+  queueTitle: (n) => `${n} ${plural(n, "nouveau fichier", "nouveaux fichiers")} en attente`,
+  queued: "En attente de la prochaine analyse",
+  clear: "Effacer",
+
+  answerLabel: "Réponse aujourd’hui",
+  notYet: "PAS ENCORE",
+  ready: "PRÊT POUR SIGNATURE",
+  fixN: (n) => `Réglez ${plural(n, "le point", `les ${n} points`)} ci-dessous et le dossier pourra être signé.`,
+  readyText: "Toutes les décisions sont prises. Une personne signe encore le certificat.",
+  inputsCard: "Intrants avec preuve d’origine",
+  inputsCaption: "Part orange : intrants que nous ne pouvons pas encore prouver",
+  fieldsCard: "Champs appuyés par des documents",
+  fieldsCaption: "Chacun renvoie au document d’origine",
+
+  todoTitle: (n) => `Vos tâches · ${n}`,
+  supplierTitle: (s) => `Obtenir une preuve d’origine de ${s}`,
+  supplierDetail: (inputs, items) => `${inputs} : aucun(e) ${items} au dossier.`,
+  draftEmail: "Rédiger le courriel",
+  review: "Examiner",
+  done: "Fait",
+  allDone: "Plus aucune décision à prendre.",
+  hsTaskTitle: "Confirmer le code SH",
+  hsTaskDetail: (codes) => `Vos documents utilisent des codes différents (${codes}). Nous en suggérons un ci-dessous.`,
+  hsTaskDone: (code, name) => (name ? `${name} a choisi ${code}.` : `Choisi : ${code}.`),
+  fieldTask: {
+    steel_melt_pour_country: {
+      title: "Vérifier où l’acier a été fondu",
+      detail: (v) => `Les sources nomment plus d’un pays : ${v}.`,
+    },
+    origin_criterion: {
+      title: "Justifier le critère d’origine",
+      detail: (v) =>
+        `Le certificat revendique le critère ${v}, mais aucun calcul de coûts ni analyse de règle n’est au dossier.`,
+    },
+  },
+  fieldTaskFallback: (label) => `Examiner : ${label}`,
+
+  inputsTitle: (part, n) => `Ce qui entre dans ${part} · ${n} intrants`,
+  colInput: "Intrant",
+  colSupplier: "Fournisseur",
+  colMadeIn: "Fabriqué en",
+  colEvidence: "Preuve au dossier",
+  colProof: "Preuve",
+  proof: { proven: "Prouvé", gaps: "Lacunes", none: "Manquante" },
+  outsideCusma: "hors ACEUM",
+  unknown: "Inconnu",
+
+  hsTitle: "Code SH · nous suggérons, vous décidez",
+  hsChecked: (n) => `${n} documents vérifiés`,
+  suggested: "SUGGÉRÉ",
+  suggestedWhy: (n, m) => `${n} documents sur ${m} utilisent ce code`,
+  foundIn: "Trouvé dans",
+  confirm: (code) => `Confirmer ${code}`,
+  use: (code) => `Utiliser ${code}`,
+  disclaimer:
+    "Ceci n’est pas une décision douanière. Votre choix est consigné à votre nom, dans ce navigateur seulement.",
+  chosen: (code, name) => (name ? `${name} a choisi ${code}.` : `Choisi : ${code}.`),
+  undo: "Annuler",
+  seeSources: (n) => `Voir les ${n} sources`,
+  readOnly: "Vous êtes connecté en lecture seule; les décisions sont désactivées.",
+
+  signInTitle: "Connexion à Origin Desk",
+  signInBody: "Choisissez qui vous êtes. Les décisions sont consignées sous ce nom.",
+  demoNote: "Connexion de démonstration : aucun mot de passe, aucun serveur. Votre choix reste dans ce navigateur.",
+  roleApprover: "Approbateur",
+  roleViewer: "Lecture seule",
+  approverDesc: "Peut confirmer et accepter les décisions. Chacune est consignée sous ce nom.",
+  viewerDesc: "Peut voir tous les champs et toutes les sources, mais ne peut rien confirmer ni accepter.",
+  viewerName: "Lecteur",
+  signOut: "Se déconnecter",
+
+  approvalsTitle: (n) => `Journal des approbations · ${n}`,
+  approvalsEmpty: "Aucune décision enregistrée.",
+  approvalsNote:
+    "Conservé dans ce navigateur seulement. Annuler une décision ajoute une entrée; rien n’est effacé.",
+  colWhen: "Quand",
+  colWho: "Qui",
+  colDecision: "Décision",
+  logHsSet: (code) => `Code SH fixé à ${code}`,
+  logHsCleared: (code) => `Code SH ${code} annulé`,
+
+  evidenceTitle: (n) => `Tous les champs et leurs sources · ${n}`,
+  evidenceDesc: "Chaque valeur, son statut, et la page ou la cellule d’où elle provient.",
+  evidenceNote:
+    "Les noms de champs, les valeurs et les notes proviennent des documents et du pipeline; ils ne sont pas traduits.",
+
+  email: {
+    subject: (part) => `Demande de documents d’origine pour ${part}`,
+    body: (supplier, part, lines) =>
+      `Bonjour à l’équipe ${supplier},\n\nNous préparons une certification d’origine ACEUM (CUSMA) pour ${part}. Pour les articles ci-dessous, nous n’avons pas encore de preuve d’origine au dossier :\n\n${lines}\n\nPourriez-vous nous faire parvenir une déclaration du fournisseur ou un certificat d’origine pour ces articles, y compris le pays de fusion / coulée s’il y a lieu ?\n\nMerci,\nAvonbrook Precision Works`,
+  },
+};
+
+const STRINGS: Record<Lang, Strings> = { en, fr };
+
+/** `2026-11-28T03:48:39` -> `Nov 28` / `28 nov.` — string work only, no clock. */
+export function shortDate(value: string, lang: Lang): string {
+  const match = /^\d{4}-(\d{2})-(\d{2})/.exec(value);
+  if (!match) return value;
+  const month = MONTHS[lang][Number(match[1]) - 1];
+  const day = String(Number(match[2]));
+  return lang === "fr" ? `${day} ${month}` : `${month} ${day}`;
+}
+
+export function countryLabel(code: string, lang: Lang): string {
+  return COUNTRIES[lang][code.toUpperCase()] ?? code;
+}
+
+export function hsHeading(code: string, lang: Lang): string | null {
+  return HS_HEADINGS[lang][code] ?? null;
+}
+
+export function missingItems(fieldIds: readonly string[], lang: Lang): string {
+  return [...new Set(fieldIds)].map((id) => MISSING_ITEMS[lang][id] ?? id.replace(/_/g, " ")).join(", ");
+}
+
+interface LangState {
+  lang: Lang;
+  setLang: (lang: Lang) => void;
+  t: Strings;
+}
+
+const LangContext = createContext<LangState>({ lang: "en", setLang: () => {}, t: en });
+
+const STORAGE_KEY = "origin-desk:lang";
+
+export function LangProvider({ children }: { children: React.ReactNode }) {
+  // Always render English first so the prerendered HTML matches hydration,
+  // then switch to a remembered choice.
+  const [lang, setLangState] = useState<Lang>("en");
+
+  useEffect(() => {
+    try {
+      const saved = window.localStorage.getItem(STORAGE_KEY);
+      if (saved === "fr") setLangState("fr");
+    } catch {
+      /* storage blocked: stay in English */
+    }
+  }, []);
+
+  useEffect(() => {
+    document.documentElement.lang = lang;
+  }, [lang]);
+
+  const setLang = (next: Lang) => {
+    setLangState(next);
+    try {
+      window.localStorage.setItem(STORAGE_KEY, next);
+    } catch {
+      /* not persisted; still switches for this visit */
+    }
+  };
+
+  return <LangContext.Provider value={{ lang, setLang, t: STRINGS[lang] }}>{children}</LangContext.Provider>;
+}
+
+export function useLang(): LangState {
+  return useContext(LangContext);
+}

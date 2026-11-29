@@ -1,0 +1,2874 @@
+{
+  "schema": {
+    "id": "cusma_origin",
+    "title": "CUSMA Certification of Origin",
+    "version": "1.0.0"
+  },
+  "part": "AMB-240",
+  "generated_at": "2026-11-28T03:48:40",
+  "summary": {
+    "confirmed": 96,
+    "conflicting": 2,
+    "inferred": 1,
+    "missing": 18,
+    "total": 117
+  },
+  "sections": [
+    {
+      "id": "certification",
+      "title": "Certification",
+      "description": "Fields that appear on the issued certificate itself.",
+      "repeat_group": false,
+      "rows": [
+        {
+          "field_id": "certifier",
+          "label": "Certifier",
+          "type": "text",
+          "required": true,
+          "status": "confirmed",
+          "value": "Exporter and producer. Marcus Oyelaran, Sales & Estimating Manager, Avonbrook Precision Works (Example) Inc., 77 Millrace Industrial Road, Stratford, ON N5A 9Z9, Canada. Tel. 519-555-0142 · m.oyelaran@avonbrook.fabieworks.com",
+          "sources": [
+            {
+              "path": "Data/Avonbrook/05_Trade/CUSMA/APW-CUSMA-2026-01_Certification_Brennick.pdf",
+              "doc_type": "certification",
+              "snippet": "Exporter and producer. Marcus Oyelaran, Sales & Estimating Manager, Avonbrook Precision Works (Example) Inc., 77 Millrace Industrial Road, Stratford, ON N5A 9Z9, Canada. Tel. 519-555-0142 · m.oyelaran",
+              "page": 1,
+              "bbox": [
+                0.5049,
+                0.23219,
+                0.90057,
+                0.29595
+              ],
+              "method": "native",
+              "image": "pages/b5b8dd21cf52/p1.png",
+              "extracted_by": "rules:certification"
+            }
+          ],
+          "note": "",
+          "evidence_types": [
+            "certification"
+          ]
+        },
+        {
+          "field_id": "exporter",
+          "label": "Exporter",
+          "type": "text",
+          "required": true,
+          "status": "confirmed",
+          "value": "Avonbrook Precision Works (Example) Inc., 77 Millrace Industrial Road, Stratford, ON N5A 9Z9, Canada. Tel. 519-555-0142 · info@avonbrook.fabieworks.com",
+          "sources": [
+            {
+              "path": "Data/Avonbrook/05_Trade/CUSMA/APW-CUSMA-2026-01_Certification_Brennick.pdf",
+              "doc_type": "certification",
+              "snippet": "Avonbrook Precision Works (Example) Inc., 77 Millrace Industrial Road, Stratford, ON N5A 9Z9, Canada. Tel. 519-555-0142 · info@avonbrook.fabieworks.com",
+              "page": 1,
+              "bbox": [
+                0.5049,
+                0.30606,
+                0.88386,
+                0.3433
+              ],
+              "method": "native",
+              "image": "pages/b5b8dd21cf52/p1.png",
+              "extracted_by": "rules:certification"
+            }
+          ],
+          "note": "",
+          "evidence_types": [
+            "certification"
+          ]
+        },
+        {
+          "field_id": "producer",
+          "label": "Producer",
+          "type": "text",
+          "required": true,
+          "status": "confirmed",
+          "value": "Avonbrook Precision Works (Example) Inc., 77 Millrace Industrial Road, Stratford, ON N5A 9Z9, Canada. Tel. 519-555-0142 · info@avonbrook.fabieworks.com",
+          "sources": [
+            {
+              "path": "Data/Avonbrook/05_Trade/CUSMA/APW-CUSMA-2026-01_Certification_Brennick.pdf",
+              "doc_type": "certification",
+              "snippet": "Same as exporter",
+              "page": 1,
+              "bbox": [
+                0.5049,
+                0.3534,
+                0.62837,
+                0.36414
+              ],
+              "method": "native",
+              "image": "pages/b5b8dd21cf52/p1.png",
+              "extracted_by": "rules:certification"
+            }
+          ],
+          "note": "",
+          "evidence_types": [
+            "certification"
+          ]
+        },
+        {
+          "field_id": "importer",
+          "label": "Importer",
+          "type": "text",
+          "required": true,
+          "status": "confirmed",
+          "value": "Brennick Material Handling Inc., 3300 Example Parkway, Toledo, OH 43699, USA. Tel. 419-555-0174 · d.whitcombe@brennick.example",
+          "sources": [
+            {
+              "path": "Data/Avonbrook/05_Trade/CUSMA/APW-CUSMA-2026-01_Certification_Brennick.pdf",
+              "doc_type": "certification",
+              "snippet": "Brennick Material Handling Inc., 3300 Example Parkway, Toledo, OH 43699, USA. Tel. 419-555-0174 · d.whitcombe@brennick.example",
+              "page": 1,
+              "bbox": [
+                0.5049,
+                0.37424,
+                0.89882,
+                0.41149
+              ],
+              "method": "native",
+              "image": "pages/b5b8dd21cf52/p1.png",
+              "extracted_by": "rules:certification"
+            }
+          ],
+          "note": "",
+          "evidence_types": [
+            "certification"
+          ]
+        },
+        {
+          "field_id": "blanket_period",
+          "label": "Blanket period",
+          "type": "date_range",
+          "required": true,
+          "status": "confirmed",
+          "value": "2026-09-01 → 2027-08-31",
+          "sources": [
+            {
+              "path": "Data/Avonbrook/05_Trade/CUSMA/APW-CUSMA-2026-01_Certification_Brennick.pdf",
+              "doc_type": "certification",
+              "snippet": "From 2026-09-01 to 2027-08-31",
+              "page": 1,
+              "bbox": [
+                0.5049,
+                0.42159,
+                0.72921,
+                0.43232
+              ],
+              "method": "native",
+              "image": "pages/b5b8dd21cf52/p1.png",
+              "extracted_by": "rules:certification"
+            }
+          ],
+          "note": "",
+          "evidence_types": [
+            "certification"
+          ]
+        },
+        {
+          "field_id": "description",
+          "label": "Description (per line)",
+          "type": "text",
+          "required": true,
+          "status": "confirmed",
+          "value": "Hybrid steel/aluminium isolated equipment mount",
+          "sources": [
+            {
+              "path": "Data/Avonbrook/05_Trade/CUSMA/APW-CUSMA-2026-01_Certification_Brennick.pdf",
+              "doc_type": "certification",
+              "snippet": "Hybrid steel/aluminium isolated equipment mount BMH-IM-5120 B",
+              "page": 1,
+              "bbox": [
+                0.25493,
+                0.57878,
+                0.76441,
+                0.62929
+              ],
+              "method": "native",
+              "image": "pages/b5b8dd21cf52/p1.png",
+              "extracted_by": "rules:certification"
+            }
+          ],
+          "note": "",
+          "evidence_types": [
+            "certification"
+          ]
+        },
+        {
+          "field_id": "customer_part_no",
+          "label": "Customer part no.",
+          "type": "text",
+          "required": false,
+          "status": "confirmed",
+          "value": "BMH-IM-5120",
+          "sources": [
+            {
+              "path": "Data/Avonbrook/04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx",
+              "doc_type": "bom",
+              "snippet": "AMB-240 Customer P/N: BMH-IM-5120",
+              "sheet": "Summary",
+              "cell": "D8",
+              "extracted_by": "rules:bom_summary"
+            },
+            {
+              "path": "Data/Avonbrook/05_Trade/CUSMA/APW-CUSMA-2026-01_Certification_Brennick.pdf",
+              "doc_type": "certification",
+              "snippet": "Hybrid steel/aluminium isolated equipment mount BMH-IM-5120 B",
+              "page": 1,
+              "bbox": [
+                0.25493,
+                0.57878,
+                0.76441,
+                0.62929
+              ],
+              "method": "native",
+              "image": "pages/b5b8dd21cf52/p1.png",
+              "extracted_by": "rules:certification"
+            }
+          ],
+          "note": "",
+          "evidence_types": [
+            "bom",
+            "certification"
+          ]
+        },
+        {
+          "field_id": "hs_classification",
+          "label": "HS tariff classification (6-digit)",
+          "type": "hs_code",
+          "required": true,
+          "status": "conflicting",
+          "value": "7326.90 vs 8431.39",
+          "sources": [
+            {
+              "path": "Data/Avonbrook/05_Trade/CUSMA/Section232_Response_Brennick_Apr2026.xlsx",
+              "doc_type": "metal_declaration",
+              "snippet": "AMB-240 HS (APW): 7326.90",
+              "sheet": "Summary",
+              "cell": "J5",
+              "extracted_by": "rules:section232"
+            },
+            {
+              "path": "Data/Avonbrook/02_Sales/Brennick/4500012877.pdf",
+              "doc_type": "purchase_order",
+              "snippet": "BMH-IM-5120 | Isolated | equipment mount | 8431.39 | 600 | 172.50 | 103,500.00",
+              "page": 1,
+              "image": "pages/0c613eea8751/p1.png",
+              "extracted_by": "rules:purchase_order"
+            },
+            {
+              "path": "Data/Avonbrook/02_Sales/Brennick/INV-26-0877_Brennick.pdf",
+              "doc_type": "invoice",
+              "snippet": "BMH-IM-5120 | Isolated | equipment mount | 7326.90 | 100 | 172.50 | 17,250.00 | Paul Beaudry | ______________________________________ | Paul Beaudry | Controller & Office Manager | Authorized signatur",
+              "page": 1,
+              "image": "pages/6e2d921102d8/p1.png",
+              "extracted_by": "rules:invoice"
+            }
+          ],
+          "note": "Sources disagree: 7326.90 (metal_declaration) vs 8431.39 (purchase_order)",
+          "evidence_types": [
+            "invoice",
+            "metal_declaration",
+            "purchase_order"
+          ]
+        },
+        {
+          "field_id": "origin_criterion",
+          "label": "Origin criterion",
+          "type": "enum",
+          "required": true,
+          "status": "inferred",
+          "value": "B",
+          "sources": [
+            {
+              "path": "Data/Avonbrook/05_Trade/CUSMA/APW-CUSMA-2026-01_Certification_Brennick.pdf",
+              "doc_type": "certification",
+              "snippet": "Hybrid steel/aluminium isolated equipment mount BMH-IM-5120 B",
+              "page": 1,
+              "bbox": [
+                0.25493,
+                0.57878,
+                0.76441,
+                0.62929
+              ],
+              "method": "native",
+              "image": "pages/b5b8dd21cf52/p1.png",
+              "extracted_by": "rules:certification"
+            }
+          ],
+          "note": "No product-specific rule analysis or cost roll-up is on file, so this criterion is asserted by the certificate but unsupported by any working paper.",
+          "evidence_types": [
+            "certification"
+          ]
+        },
+        {
+          "field_id": "certification_statement",
+          "label": "Certification statement",
+          "type": "text",
+          "required": true,
+          "status": "confirmed",
+          "value": "I certify that the goods described in this document qualify as originating and the information contained in this document is true and accurate. I assume responsibility for proving such representations and agree to maintain and present upon request or to make available during a verification visit, documentation necessary to support this certification.",
+          "sources": [
+            {
+              "path": "Data/Avonbrook/05_Trade/CUSMA/APW-CUSMA-2026-01_Certification_Brennick.pdf",
+              "doc_type": "certification",
+              "snippet": "I certify that the goods described in this document qualify as originating and the information contained in this document is true and accurate. I assume responsibility for proving such representations",
+              "page": 1,
+              "bbox": [
+                0.09318,
+                0.66431,
+                0.89745,
+                0.69209
+              ],
+              "method": "native",
+              "image": "pages/b5b8dd21cf52/p1.png",
+              "extracted_by": "rules:certification"
+            }
+          ],
+          "note": "",
+          "evidence_types": [
+            "certification"
+          ]
+        },
+        {
+          "field_id": "authorized_signature",
+          "label": "Authorized signature",
+          "type": "text",
+          "required": true,
+          "status": "confirmed",
+          "value": "Exporter and producer. Marcus Oyelaran, Sales & Estimating Manager, Avonbrook Precision Works (Example) Inc., 77 Millrace Industrial Road, Stratford, ON N5A 9Z9",
+          "sources": [
+            {
+              "path": "Data/Avonbrook/05_Trade/CUSMA/APW-CUSMA-2026-01_Certification_Brennick.pdf",
+              "doc_type": "certification",
+              "snippet": "Exporter and producer. Marcus Oyelaran, Sales & Estimating Manager, Avonbrook Precision Works (Example) Inc., 77 Millrace Industrial Road, Stratford, ON N5A 9Z9, Canada. Tel. 519-555-0142 · m.oyelaran",
+              "page": 1,
+              "bbox": [
+                0.5049,
+                0.23219,
+                0.90057,
+                0.29595
+              ],
+              "method": "native",
+              "image": "pages/b5b8dd21cf52/p1.png",
+              "extracted_by": "rules:certification"
+            }
+          ],
+          "note": "",
+          "evidence_types": [
+            "certification"
+          ]
+        },
+        {
+          "field_id": "reference",
+          "label": "Reference",
+          "type": "text",
+          "required": false,
+          "status": "confirmed",
+          "value": "Brennick purchase order 4500012877. This certification applies to all shipments of the goods",
+          "sources": [
+            {
+              "path": "Data/Avonbrook/05_Trade/CUSMA/APW-CUSMA-2026-01_Certification_Brennick.pdf",
+              "doc_type": "certification",
+              "snippet": "Reference: Brennick purchase order 4500012877. This certification applies to all shipments of the goods",
+              "page": 1,
+              "bbox": [
+                0.09318,
+                0.7325,
+                0.90689,
+                0.74449
+              ],
+              "method": "native",
+              "image": "pages/b5b8dd21cf52/p1.png",
+              "extracted_by": "rules:certification"
+            }
+          ],
+          "note": "",
+          "evidence_types": [
+            "certification"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "origin_inputs",
+      "title": "Input origin evidence",
+      "description": "One row per purchased input. This is where an origin claim is actually proven or fails.",
+      "repeat_group": true,
+      "groups": [
+        {
+          "key": "CN-PWD-BLK",
+          "rows": [
+            {
+              "field_id": "input_pn",
+              "label": "Input P/N",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "CN-PWD-BLK",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Input P/N: CN-PWD-BLK",
+                  "sheet": "Inputs",
+                  "cell": "A20",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "input_description",
+              "label": "Description",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "Polyester powder coat, black (consumable)",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Description: Polyester powder coat, black (consumable)",
+                  "sheet": "Inputs",
+                  "cell": "B20",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "supplier",
+              "label": "Supplier",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "Quillmont",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Supplier: Quillmont",
+                  "sheet": "Inputs",
+                  "cell": "C20",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "used_in",
+              "label": "Used in",
+              "type": "text",
+              "required": false,
+              "status": "confirmed",
+              "value": "AMB-210, AMB-220, AMB-240",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Used in: AMB-210, AMB-220, AMB-240",
+                  "sheet": "Inputs",
+                  "cell": "D20",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "hs_bom",
+              "label": "HS (BOM)",
+              "type": "hs_code",
+              "required": false,
+              "status": "confirmed",
+              "value": "3208.20",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "HS (BOM): 3208.20",
+                  "sheet": "Inputs",
+                  "cell": "E20",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "supplier_says",
+              "label": "Supplier says",
+              "type": "text",
+              "required": false,
+              "status": "missing",
+              "value": null,
+              "sources": [],
+              "note": "No document in scope supplies this field.",
+              "evidence_types": []
+            },
+            {
+              "field_id": "evidence_on_file",
+              "label": "Evidence on file",
+              "type": "text",
+              "required": true,
+              "status": "missing",
+              "value": null,
+              "sources": [],
+              "note": "No document in scope supplies this field.",
+              "evidence_types": []
+            },
+            {
+              "field_id": "origin",
+              "label": "Origin",
+              "type": "country",
+              "required": true,
+              "status": "confirmed",
+              "value": "CA",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Origin: Canada",
+                  "sheet": "Inputs",
+                  "cell": "H20",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "melt_cast",
+              "label": "Melt / cast",
+              "type": "country",
+              "required": true,
+              "status": "missing",
+              "value": null,
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Melt / cast: n/a",
+                  "sheet": "Inputs",
+                  "cell": "I20",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "rejected_values": [
+                "n/a"
+              ],
+              "note": "A source mentions 'n/a', but that is not usable as evidence (hedged, unknown, or not a country value). No document in scope supplies this field.",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "supplier_cusma_cert",
+              "label": "Supplier CUSMA cert?",
+              "type": "text",
+              "required": true,
+              "status": "missing",
+              "value": null,
+              "sources": [],
+              "note": "'n/a - MTR' is not an origin certificate. Treat it as no certificate.",
+              "evidence_types": []
+            },
+            {
+              "field_id": "comment",
+              "label": "Comment",
+              "type": "text",
+              "required": false,
+              "status": "confirmed",
+              "value": "consumable",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Comment: consumable",
+                  "sheet": "Inputs",
+                  "cell": "K20",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "CN-WIRE-ER70",
+          "rows": [
+            {
+              "field_id": "input_pn",
+              "label": "Input P/N",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "CN-WIRE-ER70",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Input P/N: CN-WIRE-ER70",
+                  "sheet": "Inputs",
+                  "cell": "A21",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "input_description",
+              "label": "Description",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "MIG wire ER70S-6 (consumable)",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Description: MIG wire ER70S-6 (consumable)",
+                  "sheet": "Inputs",
+                  "cell": "B21",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "supplier",
+              "label": "Supplier",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "Quillmont",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Supplier: Quillmont",
+                  "sheet": "Inputs",
+                  "cell": "C21",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "used_in",
+              "label": "Used in",
+              "type": "text",
+              "required": false,
+              "status": "confirmed",
+              "value": "AMB-210, AMB-220, AMB-240",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Used in: AMB-210, AMB-220, AMB-240",
+                  "sheet": "Inputs",
+                  "cell": "D21",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "hs_bom",
+              "label": "HS (BOM)",
+              "type": "hs_code",
+              "required": false,
+              "status": "confirmed",
+              "value": "7229.20",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "HS (BOM): 7229.20",
+                  "sheet": "Inputs",
+                  "cell": "E21",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "supplier_says",
+              "label": "Supplier says",
+              "type": "text",
+              "required": false,
+              "status": "missing",
+              "value": null,
+              "sources": [],
+              "note": "No document in scope supplies this field.",
+              "evidence_types": []
+            },
+            {
+              "field_id": "evidence_on_file",
+              "label": "Evidence on file",
+              "type": "text",
+              "required": true,
+              "status": "missing",
+              "value": null,
+              "sources": [],
+              "note": "No document in scope supplies this field.",
+              "evidence_types": []
+            },
+            {
+              "field_id": "origin",
+              "label": "Origin",
+              "type": "country",
+              "required": true,
+              "status": "confirmed",
+              "value": "US",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Origin: USA",
+                  "sheet": "Inputs",
+                  "cell": "H21",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "melt_cast",
+              "label": "Melt / cast",
+              "type": "country",
+              "required": true,
+              "status": "missing",
+              "value": null,
+              "sources": [],
+              "note": "No document in scope supplies this field.",
+              "evidence_types": []
+            },
+            {
+              "field_id": "supplier_cusma_cert",
+              "label": "Supplier CUSMA cert?",
+              "type": "text",
+              "required": true,
+              "status": "missing",
+              "value": null,
+              "sources": [],
+              "note": "'n/a - MTR' is not an origin certificate. Treat it as no certificate.",
+              "evidence_types": []
+            },
+            {
+              "field_id": "comment",
+              "label": "Comment",
+              "type": "text",
+              "required": false,
+              "status": "confirmed",
+              "value": "consumable",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Comment: consumable",
+                  "sheet": "Inputs",
+                  "cell": "K21",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "HW-M10-BOLT",
+          "rows": [
+            {
+              "field_id": "input_pn",
+              "label": "Input P/N",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "HW-M10-BOLT",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Input P/N: HW-M10-BOLT",
+                  "sheet": "Inputs",
+                  "cell": "A17",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "input_description",
+              "label": "Description",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "Hex bolt M10x30 cl 8.8 zinc + nut",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Description: Hex bolt M10x30 cl 8.8 zinc + nut",
+                  "sheet": "Inputs",
+                  "cell": "B17",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "supplier",
+              "label": "Supplier",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "Kestwood",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Supplier: Kestwood",
+                  "sheet": "Inputs",
+                  "cell": "C17",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "used_in",
+              "label": "Used in",
+              "type": "text",
+              "required": false,
+              "status": "confirmed",
+              "value": "AMB-240",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Used in: AMB-240",
+                  "sheet": "Inputs",
+                  "cell": "D17",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "hs_bom",
+              "label": "HS (BOM)",
+              "type": "hs_code",
+              "required": false,
+              "status": "confirmed",
+              "value": "7318.15",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "HS (BOM): 7318.15",
+                  "sheet": "Inputs",
+                  "cell": "E17",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "supplier_says",
+              "label": "Supplier says",
+              "type": "text",
+              "required": false,
+              "status": "confirmed",
+              "value": "USA",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Supplier says: USA",
+                  "sheet": "Inputs",
+                  "cell": "F17",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "evidence_on_file",
+              "label": "Evidence on file",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "Kestwood CUSMA certification 2026",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Evidence on file: Kestwood CUSMA certification 2026",
+                  "sheet": "Inputs",
+                  "cell": "G17",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "origin",
+              "label": "Origin",
+              "type": "country",
+              "required": true,
+              "status": "confirmed",
+              "value": "US",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Origin: USA",
+                  "sheet": "Inputs",
+                  "cell": "H17",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "melt_cast",
+              "label": "Melt / cast",
+              "type": "country",
+              "required": true,
+              "status": "confirmed",
+              "value": "US",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Melt / cast: USA",
+                  "sheet": "Inputs",
+                  "cell": "I17",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "supplier_cusma_cert",
+              "label": "Supplier CUSMA cert?",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "Yes (2026-01-15)",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Supplier CUSMA cert?: Yes (2026-01-15)",
+                  "sheet": "Inputs",
+                  "cell": "J17",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "comment",
+              "label": "Comment",
+              "type": "text",
+              "required": false,
+              "status": "missing",
+              "value": null,
+              "sources": [],
+              "note": "No document in scope supplies this field.",
+              "evidence_types": []
+            }
+          ]
+        },
+        {
+          "key": "PC-CLV-KIT",
+          "rows": [
+            {
+              "field_id": "input_pn",
+              "label": "Input P/N",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "PC-CLV-KIT",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Input P/N: PC-CLV-KIT",
+                  "sheet": "Inputs",
+                  "cell": "A14",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "input_description",
+              "label": "Description",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "Stainless clevis pin + R-clip kit",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Description: Stainless clevis pin + R-clip kit",
+                  "sheet": "Inputs",
+                  "cell": "B14",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "supplier",
+              "label": "Supplier",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "Jorvantek",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Supplier: Jorvantek",
+                  "sheet": "Inputs",
+                  "cell": "C14",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "used_in",
+              "label": "Used in",
+              "type": "text",
+              "required": false,
+              "status": "confirmed",
+              "value": "AMB-240",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Used in: AMB-240",
+                  "sheet": "Inputs",
+                  "cell": "D14",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "hs_bom",
+              "label": "HS (BOM)",
+              "type": "hs_code",
+              "required": false,
+              "status": "confirmed",
+              "value": "7318.24",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "HS (BOM): 7318.24",
+                  "sheet": "Inputs",
+                  "cell": "E14",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "supplier_says",
+              "label": "Supplier says",
+              "type": "text",
+              "required": false,
+              "status": "confirmed",
+              "value": "Taiwan",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Supplier says: Taiwan",
+                  "sheet": "Inputs",
+                  "cell": "F14",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "evidence_on_file",
+              "label": "Evidence on file",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "Jorvantek commercial invoice",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Evidence on file: Jorvantek commercial invoice",
+                  "sheet": "Inputs",
+                  "cell": "G14",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "origin",
+              "label": "Origin",
+              "type": "country",
+              "required": true,
+              "status": "confirmed",
+              "value": "TW",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Origin: Taiwan",
+                  "sheet": "Inputs",
+                  "cell": "H14",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "melt_cast",
+              "label": "Melt / cast",
+              "type": "country",
+              "required": true,
+              "status": "confirmed",
+              "value": "TW",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Melt / cast: Taiwan",
+                  "sheet": "Inputs",
+                  "cell": "I14",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "supplier_cusma_cert",
+              "label": "Supplier CUSMA cert?",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "n/a (non-CUSMA)",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Supplier CUSMA cert?: n/a (non-CUSMA)",
+                  "sheet": "Inputs",
+                  "cell": "J14",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "comment",
+              "label": "Comment",
+              "type": "text",
+              "required": false,
+              "status": "missing",
+              "value": null,
+              "sources": [],
+              "note": "No document in scope supplies this field.",
+              "evidence_types": []
+            }
+          ]
+        },
+        {
+          "key": "PC-GUS-G14",
+          "rows": [
+            {
+              "field_id": "input_pn",
+              "label": "Input P/N",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "PC-GUS-G14",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Input P/N: PC-GUS-G14",
+                  "sheet": "Inputs",
+                  "cell": "A13",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "input_description",
+              "label": "Description",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "Stamped steel gusset G14 (sub-bracket)",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Description: Stamped steel gusset G14 (sub-bracket)",
+                  "sheet": "Inputs",
+                  "cell": "B13",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "supplier",
+              "label": "Supplier",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "Bayline",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Supplier: Bayline",
+                  "sheet": "Inputs",
+                  "cell": "C13",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "used_in",
+              "label": "Used in",
+              "type": "text",
+              "required": false,
+              "status": "confirmed",
+              "value": "AMB-240",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Used in: AMB-240",
+                  "sheet": "Inputs",
+                  "cell": "D13",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "hs_bom",
+              "label": "HS (BOM)",
+              "type": "hs_code",
+              "required": false,
+              "status": "confirmed",
+              "value": "7326.19",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "HS (BOM): 7326.19",
+                  "sheet": "Inputs",
+                  "cell": "E13",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "supplier_says",
+              "label": "Supplier says",
+              "type": "text",
+              "required": false,
+              "status": "confirmed",
+              "value": "Made in Canada (slip)",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Supplier says: Made in Canada (slip)",
+                  "sheet": "Inputs",
+                  "cell": "F13",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "evidence_on_file",
+              "label": "Evidence on file",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "Bayline packing slip Jan-26; Bayline decl. May-26",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Evidence on file: Bayline packing slip Jan-26; Bayline decl. May-26",
+                  "sheet": "Inputs",
+                  "cell": "G13",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "origin",
+              "label": "Origin",
+              "type": "country",
+              "required": true,
+              "status": "missing",
+              "value": null,
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Origin: Canada?",
+                  "sheet": "Inputs",
+                  "cell": "H13",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "rejected_values": [
+                "Canada?"
+              ],
+              "note": "A source mentions 'Canada?', but that is not usable as evidence (hedged, unknown, or not a country value). A mill test report proves heat chemistry, not origin. Only a supplier's origin certificate proves origin.",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "melt_cast",
+              "label": "Melt / cast",
+              "type": "country",
+              "required": true,
+              "status": "missing",
+              "value": null,
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Melt / cast: ?",
+                  "sheet": "Inputs",
+                  "cell": "I13",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "rejected_values": [
+                "?"
+              ],
+              "note": "A source mentions '?', but that is not usable as evidence (hedged, unknown, or not a country value). No document in scope supplies this field.",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "supplier_cusma_cert",
+              "label": "Supplier CUSMA cert?",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "No",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Supplier CUSMA cert?: No",
+                  "sheet": "Inputs",
+                  "cell": "J13",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "comment",
+              "label": "Comment",
+              "type": "text",
+              "required": false,
+              "status": "confirmed",
+              "value": "see comment",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Comment: see comment",
+                  "sheet": "Inputs",
+                  "cell": "K13",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "PC-ISO-PAD",
+          "rows": [
+            {
+              "field_id": "input_pn",
+              "label": "Input P/N",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "PC-ISO-PAD",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Input P/N: PC-ISO-PAD",
+                  "sheet": "Inputs",
+                  "cell": "A15",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "input_description",
+              "label": "Description",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "Rubber-metal isolator pad M10",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Description: Rubber-metal isolator pad M10",
+                  "sheet": "Inputs",
+                  "cell": "B15",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "supplier",
+              "label": "Supplier",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "Jorvantek",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Supplier: Jorvantek",
+                  "sheet": "Inputs",
+                  "cell": "C15",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "used_in",
+              "label": "Used in",
+              "type": "text",
+              "required": false,
+              "status": "confirmed",
+              "value": "AMB-240",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Used in: AMB-240",
+                  "sheet": "Inputs",
+                  "cell": "D15",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "hs_bom",
+              "label": "HS (BOM)",
+              "type": "hs_code",
+              "required": false,
+              "status": "confirmed",
+              "value": "4016.99",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "HS (BOM): 4016.99",
+                  "sheet": "Inputs",
+                  "cell": "E15",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "supplier_says",
+              "label": "Supplier says",
+              "type": "text",
+              "required": false,
+              "status": "confirmed",
+              "value": "Taiwan",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Supplier says: Taiwan",
+                  "sheet": "Inputs",
+                  "cell": "F15",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "evidence_on_file",
+              "label": "Evidence on file",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "Jorvantek commercial invoice",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Evidence on file: Jorvantek commercial invoice",
+                  "sheet": "Inputs",
+                  "cell": "G15",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "origin",
+              "label": "Origin",
+              "type": "country",
+              "required": true,
+              "status": "confirmed",
+              "value": "TW",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Origin: Taiwan",
+                  "sheet": "Inputs",
+                  "cell": "H15",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "melt_cast",
+              "label": "Melt / cast",
+              "type": "country",
+              "required": true,
+              "status": "missing",
+              "value": null,
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Melt / cast: n/a",
+                  "sheet": "Inputs",
+                  "cell": "I15",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "rejected_values": [
+                "n/a"
+              ],
+              "note": "A source mentions 'n/a', but that is not usable as evidence (hedged, unknown, or not a country value). No document in scope supplies this field.",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "supplier_cusma_cert",
+              "label": "Supplier CUSMA cert?",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "n/a (non-CUSMA)",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Supplier CUSMA cert?: n/a (non-CUSMA)",
+                  "sheet": "Inputs",
+                  "cell": "J15",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "comment",
+              "label": "Comment",
+              "type": "text",
+              "required": false,
+              "status": "missing",
+              "value": null,
+              "sources": [],
+              "note": "No document in scope supplies this field.",
+              "evidence_types": []
+            }
+          ]
+        },
+        {
+          "key": "RM-AL-PL6061",
+          "rows": [
+            {
+              "field_id": "input_pn",
+              "label": "Input P/N",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "RM-AL-PL6061",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Input P/N: RM-AL-PL6061",
+                  "sheet": "Inputs",
+                  "cell": "A11",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "input_description",
+              "label": "Description",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "Tôle/plaque aluminium 6061-T651 6 mm",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Description: Tôle/plaque aluminium 6061-T651 6 mm",
+                  "sheet": "Inputs",
+                  "cell": "B11",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "supplier",
+              "label": "Supplier",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "Alumarel",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Supplier: Alumarel",
+                  "sheet": "Inputs",
+                  "cell": "C11",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "used_in",
+              "label": "Used in",
+              "type": "text",
+              "required": false,
+              "status": "confirmed",
+              "value": "AMB-230, AMB-240",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Used in: AMB-230, AMB-240",
+                  "sheet": "Inputs",
+                  "cell": "D11",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "hs_bom",
+              "label": "HS (BOM)",
+              "type": "hs_code",
+              "required": false,
+              "status": "confirmed",
+              "value": "7606.12",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "HS (BOM): 7606.12",
+                  "sheet": "Inputs",
+                  "cell": "E11",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "supplier_says",
+              "label": "Supplier says",
+              "type": "text",
+              "required": false,
+              "status": "confirmed",
+              "value": "Québec",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Supplier says: Québec",
+                  "sheet": "Inputs",
+                  "cell": "F11",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "evidence_on_file",
+              "label": "Evidence on file",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "Alumarel facture / fiche technique",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Evidence on file: Alumarel facture / fiche technique",
+                  "sheet": "Inputs",
+                  "cell": "G11",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "origin",
+              "label": "Origin",
+              "type": "country",
+              "required": true,
+              "status": "confirmed",
+              "value": "CA",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Origin: Canada (QC)",
+                  "sheet": "Inputs",
+                  "cell": "H11",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "melt_cast",
+              "label": "Melt / cast",
+              "type": "country",
+              "required": true,
+              "status": "missing",
+              "value": null,
+              "sources": [],
+              "note": "No document in scope supplies this field.",
+              "evidence_types": []
+            },
+            {
+              "field_id": "supplier_cusma_cert",
+              "label": "Supplier CUSMA cert?",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "No",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Supplier CUSMA cert?: No",
+                  "sheet": "Inputs",
+                  "cell": "J11",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "comment",
+              "label": "Comment",
+              "type": "text",
+              "required": false,
+              "status": "missing",
+              "value": null,
+              "sources": [],
+              "note": "No document in scope supplies this field.",
+              "evidence_types": []
+            }
+          ]
+        },
+        {
+          "key": "RM-STL-PL12",
+          "rows": [
+            {
+              "field_id": "input_pn",
+              "label": "Input P/N",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "RM-STL-PL12",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Input P/N: RM-STL-PL12",
+                  "sheet": "Inputs",
+                  "cell": "A6",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "input_description",
+              "label": "Description",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "Steel plate 12 mm, CSA G40.21 44W",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Description: Steel plate 12 mm, CSA G40.21 44W",
+                  "sheet": "Inputs",
+                  "cell": "B6",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "supplier",
+              "label": "Supplier",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "Ridgeharbour",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Supplier: Ridgeharbour",
+                  "sheet": "Inputs",
+                  "cell": "C6",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "used_in",
+              "label": "Used in",
+              "type": "text",
+              "required": false,
+              "status": "confirmed",
+              "value": "AMB-220, AMB-240",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Used in: AMB-220, AMB-240",
+                  "sheet": "Inputs",
+                  "cell": "D6",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "hs_bom",
+              "label": "HS (BOM)",
+              "type": "hs_code",
+              "required": false,
+              "status": "confirmed",
+              "value": "7208.51",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "HS (BOM): 7208.51",
+                  "sheet": "Inputs",
+                  "cell": "E6",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "supplier_says",
+              "label": "Supplier says",
+              "type": "text",
+              "required": false,
+              "status": "confirmed",
+              "value": "Canada",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Supplier says: Canada",
+                  "sheet": "Inputs",
+                  "cell": "F6",
+                  "extracted_by": "rules:origin_tracker"
+                },
+                {
+                  "path": "Data/Avonbrook/03_Purchasing/Ridgeharbour/INV-88412.pdf",
+                  "doc_type": "document",
+                  "snippet": "D) Total (CAD) RM-STL-PL12 Plate 12 mm CSA G40.21 44W, heat 418822 (kg) 2,400 1.48 3,552.00 Donna Pike _______________________",
+                  "page": 1,
+                  "bbox": [
+                    0.25493,
+                    0.37108,
+                    0.30793,
+                    0.38181
+                  ],
+                  "method": "native",
+                  "linked_by": "tracker reference '418822'",
+                  "image": "pages/c79f959d09f6/p1.png",
+                  "extracted_by": "rules:origin_tracker"
+                },
+                {
+                  "path": "Data/Avonbrook/03_Purchasing/Ridgeharbour/inv88412_R1_scan.pdf",
+                  "doc_type": "document",
+                  "snippet": "AD) RM-STL-PL12 Plate 12 mm CSA 2,100 1.48 G40.21 44W, heat 418822 (kg) - REVISED, replaces INV-88412 3,108.00 Donna Pike Donn",
+                  "page": 1,
+                  "bbox": [
+                    0.25765,
+                    0.38879,
+                    0.30902,
+                    0.39758
+                  ],
+                  "method": "ocr",
+                  "linked_by": "tracker reference '418822'",
+                  "image": "pages/bafc5e6451db/p1.png",
+                  "extracted_by": "rules:origin_tracker"
+                },
+                {
+                  "path": "Data/Avonbrook/03_Purchasing/Ridgeharbour/MTR_Heat_418822_plate.pdf",
+                  "doc_type": "mill_certificate",
+                  "snippet": "12 mm Origin Melted and manufactured in Canada Heat Number 418822 CHEMICAL COMPOSITION (%) C: 0.16 | Mn: 1.12 | P: 0.012 | S:",
+                  "page": 1,
+                  "bbox": [
+                    0.24431,
+                    0.24394,
+                    0.29569,
+                    0.25273
+                  ],
+                  "method": "ocr",
+                  "linked_by": "tracker reference '418822'",
+                  "image": "pages/43bb56f0246d/p1.png",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "document",
+                "input_tracker",
+                "mill_certificate"
+              ]
+            },
+            {
+              "field_id": "evidence_on_file",
+              "label": "Evidence on file",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "MTR heat 418822",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Evidence on file: MTR heat 418822",
+                  "sheet": "Inputs",
+                  "cell": "G6",
+                  "extracted_by": "rules:origin_tracker"
+                },
+                {
+                  "path": "Data/Avonbrook/03_Purchasing/Ridgeharbour/INV-88412.pdf",
+                  "doc_type": "document",
+                  "snippet": "D) Total (CAD) RM-STL-PL12 Plate 12 mm CSA G40.21 44W, heat 418822 (kg) 2,400 1.48 3,552.00 Donna Pike _______________________",
+                  "page": 1,
+                  "bbox": [
+                    0.25493,
+                    0.37108,
+                    0.30793,
+                    0.38181
+                  ],
+                  "method": "native",
+                  "linked_by": "tracker reference '418822'",
+                  "image": "pages/c79f959d09f6/p1.png",
+                  "extracted_by": "rules:origin_tracker"
+                },
+                {
+                  "path": "Data/Avonbrook/03_Purchasing/Ridgeharbour/inv88412_R1_scan.pdf",
+                  "doc_type": "document",
+                  "snippet": "AD) RM-STL-PL12 Plate 12 mm CSA 2,100 1.48 G40.21 44W, heat 418822 (kg) - REVISED, replaces INV-88412 3,108.00 Donna Pike Donn",
+                  "page": 1,
+                  "bbox": [
+                    0.25765,
+                    0.38879,
+                    0.30902,
+                    0.39758
+                  ],
+                  "method": "ocr",
+                  "linked_by": "tracker reference '418822'",
+                  "image": "pages/bafc5e6451db/p1.png",
+                  "extracted_by": "rules:origin_tracker"
+                },
+                {
+                  "path": "Data/Avonbrook/03_Purchasing/Ridgeharbour/MTR_Heat_418822_plate.pdf",
+                  "doc_type": "mill_certificate",
+                  "snippet": "12 mm Origin Melted and manufactured in Canada Heat Number 418822 CHEMICAL COMPOSITION (%) C: 0.16 | Mn: 1.12 | P: 0.012 | S:",
+                  "page": 1,
+                  "bbox": [
+                    0.24431,
+                    0.24394,
+                    0.29569,
+                    0.25273
+                  ],
+                  "method": "ocr",
+                  "linked_by": "tracker reference '418822'",
+                  "image": "pages/43bb56f0246d/p1.png",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "document",
+                "input_tracker",
+                "mill_certificate"
+              ]
+            },
+            {
+              "field_id": "origin",
+              "label": "Origin",
+              "type": "country",
+              "required": true,
+              "status": "confirmed",
+              "value": "CA",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Origin: Canada",
+                  "sheet": "Inputs",
+                  "cell": "H6",
+                  "extracted_by": "rules:origin_tracker"
+                },
+                {
+                  "path": "Data/Avonbrook/03_Purchasing/Ridgeharbour/INV-88412.pdf",
+                  "doc_type": "document",
+                  "snippet": "D) Total (CAD) RM-STL-PL12 Plate 12 mm CSA G40.21 44W, heat 418822 (kg) 2,400 1.48 3,552.00 Donna Pike _______________________",
+                  "page": 1,
+                  "bbox": [
+                    0.25493,
+                    0.37108,
+                    0.30793,
+                    0.38181
+                  ],
+                  "method": "native",
+                  "linked_by": "tracker reference '418822'",
+                  "image": "pages/c79f959d09f6/p1.png",
+                  "extracted_by": "rules:origin_tracker"
+                },
+                {
+                  "path": "Data/Avonbrook/03_Purchasing/Ridgeharbour/inv88412_R1_scan.pdf",
+                  "doc_type": "document",
+                  "snippet": "AD) RM-STL-PL12 Plate 12 mm CSA 2,100 1.48 G40.21 44W, heat 418822 (kg) - REVISED, replaces INV-88412 3,108.00 Donna Pike Donn",
+                  "page": 1,
+                  "bbox": [
+                    0.25765,
+                    0.38879,
+                    0.30902,
+                    0.39758
+                  ],
+                  "method": "ocr",
+                  "linked_by": "tracker reference '418822'",
+                  "image": "pages/bafc5e6451db/p1.png",
+                  "extracted_by": "rules:origin_tracker"
+                },
+                {
+                  "path": "Data/Avonbrook/03_Purchasing/Ridgeharbour/MTR_Heat_418822_plate.pdf",
+                  "doc_type": "mill_certificate",
+                  "snippet": "12 mm Origin Melted and manufactured in Canada Heat Number 418822 CHEMICAL COMPOSITION (%) C: 0.16 | Mn: 1.12 | P: 0.012 | S:",
+                  "page": 1,
+                  "bbox": [
+                    0.24431,
+                    0.24394,
+                    0.29569,
+                    0.25273
+                  ],
+                  "method": "ocr",
+                  "linked_by": "tracker reference '418822'",
+                  "image": "pages/43bb56f0246d/p1.png",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "document",
+                "input_tracker",
+                "mill_certificate"
+              ]
+            },
+            {
+              "field_id": "melt_cast",
+              "label": "Melt / cast",
+              "type": "country",
+              "required": true,
+              "status": "confirmed",
+              "value": "CA",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Melt / cast: Canada",
+                  "sheet": "Inputs",
+                  "cell": "I6",
+                  "extracted_by": "rules:origin_tracker"
+                },
+                {
+                  "path": "Data/Avonbrook/03_Purchasing/Ridgeharbour/INV-88412.pdf",
+                  "doc_type": "document",
+                  "snippet": "D) Total (CAD) RM-STL-PL12 Plate 12 mm CSA G40.21 44W, heat 418822 (kg) 2,400 1.48 3,552.00 Donna Pike _______________________",
+                  "page": 1,
+                  "bbox": [
+                    0.25493,
+                    0.37108,
+                    0.30793,
+                    0.38181
+                  ],
+                  "method": "native",
+                  "linked_by": "tracker reference '418822'",
+                  "image": "pages/c79f959d09f6/p1.png",
+                  "extracted_by": "rules:origin_tracker"
+                },
+                {
+                  "path": "Data/Avonbrook/03_Purchasing/Ridgeharbour/inv88412_R1_scan.pdf",
+                  "doc_type": "document",
+                  "snippet": "AD) RM-STL-PL12 Plate 12 mm CSA 2,100 1.48 G40.21 44W, heat 418822 (kg) - REVISED, replaces INV-88412 3,108.00 Donna Pike Donn",
+                  "page": 1,
+                  "bbox": [
+                    0.25765,
+                    0.38879,
+                    0.30902,
+                    0.39758
+                  ],
+                  "method": "ocr",
+                  "linked_by": "tracker reference '418822'",
+                  "image": "pages/bafc5e6451db/p1.png",
+                  "extracted_by": "rules:origin_tracker"
+                },
+                {
+                  "path": "Data/Avonbrook/03_Purchasing/Ridgeharbour/MTR_Heat_418822_plate.pdf",
+                  "doc_type": "mill_certificate",
+                  "snippet": "12 mm Origin Melted and manufactured in Canada Heat Number 418822 CHEMICAL COMPOSITION (%) C: 0.16 | Mn: 1.12 | P: 0.012 | S:",
+                  "page": 1,
+                  "bbox": [
+                    0.24431,
+                    0.24394,
+                    0.29569,
+                    0.25273
+                  ],
+                  "method": "ocr",
+                  "linked_by": "tracker reference '418822'",
+                  "image": "pages/43bb56f0246d/p1.png",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "document",
+                "input_tracker",
+                "mill_certificate"
+              ]
+            },
+            {
+              "field_id": "supplier_cusma_cert",
+              "label": "Supplier CUSMA cert?",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "n/a - MTR",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Supplier CUSMA cert?: n/a - MTR",
+                  "sheet": "Inputs",
+                  "cell": "J6",
+                  "extracted_by": "rules:origin_tracker"
+                },
+                {
+                  "path": "Data/Avonbrook/03_Purchasing/Ridgeharbour/INV-88412.pdf",
+                  "doc_type": "document",
+                  "snippet": "D) Total (CAD) RM-STL-PL12 Plate 12 mm CSA G40.21 44W, heat 418822 (kg) 2,400 1.48 3,552.00 Donna Pike _______________________",
+                  "page": 1,
+                  "bbox": [
+                    0.25493,
+                    0.37108,
+                    0.30793,
+                    0.38181
+                  ],
+                  "method": "native",
+                  "linked_by": "tracker reference '418822'",
+                  "image": "pages/c79f959d09f6/p1.png",
+                  "extracted_by": "rules:origin_tracker"
+                },
+                {
+                  "path": "Data/Avonbrook/03_Purchasing/Ridgeharbour/inv88412_R1_scan.pdf",
+                  "doc_type": "document",
+                  "snippet": "AD) RM-STL-PL12 Plate 12 mm CSA 2,100 1.48 G40.21 44W, heat 418822 (kg) - REVISED, replaces INV-88412 3,108.00 Donna Pike Donn",
+                  "page": 1,
+                  "bbox": [
+                    0.25765,
+                    0.38879,
+                    0.30902,
+                    0.39758
+                  ],
+                  "method": "ocr",
+                  "linked_by": "tracker reference '418822'",
+                  "image": "pages/bafc5e6451db/p1.png",
+                  "extracted_by": "rules:origin_tracker"
+                },
+                {
+                  "path": "Data/Avonbrook/03_Purchasing/Ridgeharbour/MTR_Heat_418822_plate.pdf",
+                  "doc_type": "mill_certificate",
+                  "snippet": "12 mm Origin Melted and manufactured in Canada Heat Number 418822 CHEMICAL COMPOSITION (%) C: 0.16 | Mn: 1.12 | P: 0.012 | S:",
+                  "page": 1,
+                  "bbox": [
+                    0.24431,
+                    0.24394,
+                    0.29569,
+                    0.25273
+                  ],
+                  "method": "ocr",
+                  "linked_by": "tracker reference '418822'",
+                  "image": "pages/43bb56f0246d/p1.png",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "document",
+                "input_tracker",
+                "mill_certificate"
+              ]
+            },
+            {
+              "field_id": "comment",
+              "label": "Comment",
+              "type": "text",
+              "required": false,
+              "status": "missing",
+              "value": null,
+              "sources": [],
+              "note": "No document in scope supplies this field.",
+              "evidence_types": []
+            }
+          ]
+        },
+        {
+          "key": "RM-STL-TB50",
+          "rows": [
+            {
+              "field_id": "input_pn",
+              "label": "Input P/N",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "RM-STL-TB50",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Input P/N: RM-STL-TB50",
+                  "sheet": "Inputs",
+                  "cell": "A8",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "input_description",
+              "label": "Description",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "Steel square tube 50 x 50 x 4.8 mm, A500",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Description: Steel square tube 50 x 50 x 4.8 mm, A500",
+                  "sheet": "Inputs",
+                  "cell": "B8",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "supplier",
+              "label": "Supplier",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "Ridgeharbour",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Supplier: Ridgeharbour",
+                  "sheet": "Inputs",
+                  "cell": "C8",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "used_in",
+              "label": "Used in",
+              "type": "text",
+              "required": false,
+              "status": "confirmed",
+              "value": "AMB-220, AMB-240",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Used in: AMB-220, AMB-240",
+                  "sheet": "Inputs",
+                  "cell": "D8",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "hs_bom",
+              "label": "HS (BOM)",
+              "type": "hs_code",
+              "required": false,
+              "status": "confirmed",
+              "value": "7306.61",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "HS (BOM): 7306.61",
+                  "sheet": "Inputs",
+                  "cell": "E8",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "supplier_says",
+              "label": "Supplier says",
+              "type": "text",
+              "required": false,
+              "status": "confirmed",
+              "value": "USA",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Supplier says: USA",
+                  "sheet": "Inputs",
+                  "cell": "F8",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "evidence_on_file",
+              "label": "Evidence on file",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "MTR heat B71204",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Evidence on file: MTR heat B71204",
+                  "sheet": "Inputs",
+                  "cell": "G8",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "origin",
+              "label": "Origin",
+              "type": "country",
+              "required": true,
+              "status": "confirmed",
+              "value": "US",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Origin: USA",
+                  "sheet": "Inputs",
+                  "cell": "H8",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "melt_cast",
+              "label": "Melt / cast",
+              "type": "country",
+              "required": true,
+              "status": "confirmed",
+              "value": "US",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Melt / cast: USA",
+                  "sheet": "Inputs",
+                  "cell": "I8",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "supplier_cusma_cert",
+              "label": "Supplier CUSMA cert?",
+              "type": "text",
+              "required": true,
+              "status": "confirmed",
+              "value": "n/a - MTR",
+              "sources": [
+                {
+                  "path": "Data/Avonbrook/05_Trade/CUSMA/Origin_Tracker_DRAFT_Kelsey.xlsx",
+                  "doc_type": "input_tracker",
+                  "snippet": "Supplier CUSMA cert?: n/a - MTR",
+                  "sheet": "Inputs",
+                  "cell": "J8",
+                  "extracted_by": "rules:origin_tracker"
+                }
+              ],
+              "note": "",
+              "evidence_types": [
+                "input_tracker"
+              ]
+            },
+            {
+              "field_id": "comment",
+              "label": "Comment",
+              "type": "text",
+              "required": false,
+              "status": "missing",
+              "value": null,
+              "sources": [],
+              "note": "No document in scope supplies this field.",
+              "evidence_types": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "metal_content",
+      "title": "Metal content declaration (Section 232)",
+      "description": "A separate regime from origin. Included here because the same evidence room must satisfy it.",
+      "repeat_group": false,
+      "rows": [
+        {
+          "field_id": "net_weight_kg",
+          "label": "Net weight (kg)",
+          "type": "number",
+          "required": true,
+          "status": "confirmed",
+          "value": "7.1",
+          "sources": [
+            {
+              "path": "Data/Avonbrook/05_Trade/CUSMA/Section232_Response_Brennick_Apr2026.xlsx",
+              "doc_type": "metal_declaration",
+              "snippet": "AMB-240 Net weight (kg): 7.1",
+              "sheet": "Summary",
+              "cell": "D5",
+              "extracted_by": "rules:section232"
+            }
+          ],
+          "note": "",
+          "evidence_types": [
+            "metal_declaration"
+          ]
+        },
+        {
+          "field_id": "steel_kg",
+          "label": "Steel (kg)",
+          "type": "number",
+          "required": false,
+          "status": "confirmed",
+          "value": "6.32",
+          "sources": [
+            {
+              "path": "Data/Avonbrook/05_Trade/CUSMA/Section232_Response_Brennick_Apr2026.xlsx",
+              "doc_type": "metal_declaration",
+              "snippet": "AMB-240 Steel (kg): 6.32",
+              "sheet": "Summary",
+              "cell": "E5",
+              "extracted_by": "rules:section232"
+            }
+          ],
+          "note": "",
+          "evidence_types": [
+            "metal_declaration"
+          ]
+        },
+        {
+          "field_id": "aluminium_kg",
+          "label": "Aluminium (kg)",
+          "type": "number",
+          "required": false,
+          "status": "confirmed",
+          "value": "0.62",
+          "sources": [
+            {
+              "path": "Data/Avonbrook/05_Trade/CUSMA/Section232_Response_Brennick_Apr2026.xlsx",
+              "doc_type": "metal_declaration",
+              "snippet": "AMB-240 Aluminium (kg): 0.62",
+              "sheet": "Summary",
+              "cell": "F5",
+              "extracted_by": "rules:section232"
+            }
+          ],
+          "note": "",
+          "evidence_types": [
+            "metal_declaration"
+          ]
+        },
+        {
+          "field_id": "percent_metal",
+          "label": "% metal by weight",
+          "type": "percent",
+          "required": true,
+          "status": "confirmed",
+          "value": "97.75%",
+          "sources": [
+            {
+              "path": "Data/Avonbrook/05_Trade/CUSMA/Section232_Response_Brennick_Apr2026.xlsx",
+              "doc_type": "metal_declaration",
+              "snippet": "AMB-240 % metal by weight: 0.9775",
+              "sheet": "Summary",
+              "cell": "G5",
+              "extracted_by": "rules:section232"
+            }
+          ],
+          "note": "",
+          "evidence_types": [
+            "metal_declaration"
+          ],
+          "derived_check": "verified: 97.75%"
+        },
+        {
+          "field_id": "steel_melt_pour_country",
+          "label": "Steel melt & pour country",
+          "type": "country",
+          "required": true,
+          "status": "conflicting",
+          "value": "Canada / USA (plate, tube, gusset); Taiwan (stainless clevis pins)",
+          "sources": [
+            {
+              "path": "Data/Avonbrook/05_Trade/CUSMA/Section232_Response_Brennick_Apr2026.xlsx",
+              "doc_type": "metal_declaration",
+              "snippet": "AMB-240 Steel melt & pour country: Canada / USA (plate, tube, gusset); Taiwan (stainless clevis pins)",
+              "sheet": "Summary",
+              "cell": "H5",
+              "extracted_by": "rules:section232"
+            }
+          ],
+          "note": "This source names more than one origin (CA, US, TW). A single value cannot be confirmed from it, and the tool will not pick one.",
+          "evidence_types": [
+            "metal_declaration"
+          ]
+        },
+        {
+          "field_id": "aluminium_smelt_cast_country",
+          "label": "Aluminium smelt & cast country",
+          "type": "country",
+          "required": true,
+          "status": "confirmed",
+          "value": "CA",
+          "sources": [
+            {
+              "path": "Data/Avonbrook/05_Trade/CUSMA/Section232_Response_Brennick_Apr2026.xlsx",
+              "doc_type": "metal_declaration",
+              "snippet": "AMB-240 Aluminium smelt & cast country: Canada",
+              "sheet": "Summary",
+              "cell": "I5",
+              "extracted_by": "rules:section232"
+            }
+          ],
+          "note": "",
+          "evidence_types": [
+            "metal_declaration"
+          ]
+        }
+      ]
+    }
+  ]
+}

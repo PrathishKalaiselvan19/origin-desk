@@ -1,14 +1,41 @@
 import "server-only";
 
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 
-import type { Review, Row, Section, Source, Status } from "./types";
+import type { DataRoom, Review, Row, Section, Source, Status } from "./types";
 
-const REVIEW_FILE = path.join(process.cwd(), "public", "artifacts", "review.json");
+const ARTIFACT_DIR = path.join(process.cwd(), "public", "artifacts");
+const REVIEW_PATTERN = /^review-(.+)\.json$/;
 const STATUSES: readonly Status[] = ["confirmed", "conflicting", "inferred", "missing"];
 
-let cached: Review | null = null;
+const cached = new Map<string, Review>();
+
+/** Every part that has a review artifact, e.g. ["AMB-220", "AMB-240"]. */
+export function listParts(): string[] {
+  return readdirSync(ARTIFACT_DIR)
+    .map((name) => REVIEW_PATTERN.exec(name)?.[1])
+    .filter((part): part is string => Boolean(part))
+    .sort();
+}
+
+/** URL slug for a part: `AMB-240` -> `amb-240`. */
+export function partSlug(part: string): string {
+  return part.toLowerCase();
+}
+
+export function partFromSlug(slug: string): string | null {
+  return listParts().find((part) => partSlug(part) === slug.toLowerCase()) ?? null;
+}
+
+/** Data-room totals, copied from Data/_inventory.json. Null if the copy is absent. */
+export function getDataRoom(): DataRoom | null {
+  try {
+    return JSON.parse(readFileSync(path.join(ARTIFACT_DIR, "dataroom.json"), "utf8")) as DataRoom;
+  } catch {
+    return null;
+  }
+}
 
 function fail(where: string, detail: string): never {
   throw new Error(
@@ -63,20 +90,22 @@ function assertSection(section: unknown, where: string): asserts section is Sect
 }
 
 /**
- * Reads the review artifact copied into `public/artifacts`.
+ * Reads the review artifact for one part (`public/artifacts/review-<part>.json`).
  *
  * Read from disk rather than imported so the deployed bundle and the served
  * evidence images can never drift apart, and so a refreshed artifact takes
  * effect without a code change.
  */
-export function getReview(): Review {
-  if (cached) return cached;
+export function getReview(part: string): Review {
+  const hit = cached.get(part);
+  if (hit) return hit;
 
+  const file = path.join(ARTIFACT_DIR, `review-${part}.json`);
   let raw: string;
   try {
-    raw = readFileSync(REVIEW_FILE, "utf8");
+    raw = readFileSync(file, "utf8");
   } catch {
-    throw new Error(`Could not read ${REVIEW_FILE}. Run the artifact copy step first.`);
+    throw new Error(`Could not read ${file}. Run the artifact copy step first.`);
   }
 
   const parsed: unknown = JSON.parse(raw);
@@ -100,6 +129,7 @@ export function getReview(): Review {
   if (!Array.isArray(review.sections)) fail("root", "has no `sections` array");
   review.sections.forEach((section, i) => assertSection(section, `sections[${i}]`));
 
-  cached = parsed as Review;
-  return cached;
+  const result = parsed as Review;
+  cached.set(part, result);
+  return result;
 }

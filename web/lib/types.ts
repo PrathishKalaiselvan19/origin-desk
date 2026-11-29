@@ -77,3 +77,10 @@ export interface Review {
 }
 
 export type StatusCounts = Record<Status, number>;
+
+/** Totals from Data/_inventory.json, copied to public/artifacts/dataroom.json. */
+export interface DataRoom {
+  file_count: number;
+  needs_ocr_count: number;
+  languages: Record<string, number>;
+}

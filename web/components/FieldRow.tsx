@@ -1,6 +1,6 @@
 "use client";
 
-import { useId, useState } from "react";
+import { useEffect, useId, useState } from "react";
 
 import {
   anchorId,
@@ -24,6 +24,17 @@ export default function FieldRow({ row, sectionId, groupKey }: FieldRowProps) {
   const [open, setOpen] = useState(false);
   const generatedId = useId();
   const panelId = `panel-${generatedId.replace(/[^a-zA-Z0-9_-]/g, "")}`;
+  const rowId = anchorId(sectionId, row.field_id, groupKey);
+
+  // Arriving from a to-do "Review" link opens this row's sources.
+  useEffect(() => {
+    const openIfTargeted = () => {
+      if (window.location.hash === `#${rowId}`) setOpen(true);
+    };
+    openIfTargeted();
+    window.addEventListener("hashchange", openIfTargeted);
+    return () => window.removeEventListener("hashchange", openIfTargeted);
+  }, [rowId]);
 
   const value = displayValue(row);
   const country = row.type === "country" ? countryName(row.value) : null;
@@ -36,7 +47,7 @@ export default function FieldRow({ row, sectionId, groupKey }: FieldRowProps) {
     <>
       <tr
         className="row"
-        id={anchorId(sectionId, row.field_id, groupKey)}
+        id={rowId}
         data-status={row.status}
         data-open={open ? "true" : undefined}
       >

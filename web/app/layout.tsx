@@ -1,23 +1,41 @@
 import type { Metadata, Viewport } from "next";
+import { JetBrains_Mono, Nunito } from "next/font/google";
+
+import { LangProvider } from "@/lib/i18n";
+import { SessionProvider } from "@/lib/session";
 
 import "./globals.css";
+import "./desk.css";
+
+const nunito = Nunito({ subsets: ["latin"], variable: "--font-nunito", display: "swap" });
+const jetbrains = JetBrains_Mono({
+  subsets: ["latin"],
+  weight: "500",
+  variable: "--font-jetbrains",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
-  title: "AMB-220 · CUSMA evidence review",
+  title: "Origin Desk",
   description:
-    "Field-by-field provenance review of a CUSMA certification of origin, with every value traced to the page it came from.",
+    "CUSMA origin review: what is proven, what conflicts, what is missing — with every value traced to the page it came from.",
 };
 
-/** The screen is deliberately dark; keep the browser from re-interpreting it. */
 export const viewport: Viewport = {
-  colorScheme: "dark",
-  themeColor: "#0a0c0d",
+  colorScheme: "light",
+  themeColor: "#322A55",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
-      <body>{children}</body>
+    <html lang="en" className={`${nunito.variable} ${jetbrains.variable}`}>
+      <body>
+        {/* The session is available everywhere but required nowhere: only the
+            part pages wrap themselves in SignInGate. /passport stays public. */}
+        <LangProvider>
+          <SessionProvider>{children}</SessionProvider>
+        </LangProvider>
+      </body>
     </html>
   );
 }

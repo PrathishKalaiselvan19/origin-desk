@@ -1,8 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
-import { countStatuses, groupDescription, statLine } from "@/lib/format";
+import { groupAnchor } from "@/lib/desk";
+import { anchorId, countStatuses, groupDescription, statLine } from "@/lib/format";
 import type { Group } from "@/lib/types";
 
 import Chevron from "./Chevron";
@@ -22,10 +23,26 @@ export default function GroupSection({
 }: GroupSectionProps) {
   const [open, setOpen] = useState(defaultOpen);
   const bodyId = `group-${sectionId}-${group.key.replace(/[^a-zA-Z0-9_-]/g, "_")}`;
+  const ownId = groupAnchor(sectionId, group.key);
   const description = groupDescription(group.rows);
 
+  // A link to this group, or to any field inside it, opens the group first and
+  // then scrolls: the browser cannot scroll to a target inside a hidden block.
+  useEffect(() => {
+    const rowIds = new Set(group.rows.map((row) => anchorId(sectionId, row.field_id, group.key)));
+    const openIfTargeted = () => {
+      const target = window.location.hash.slice(1);
+      if (target !== ownId && !rowIds.has(target)) return;
+      setOpen(true);
+      requestAnimationFrame(() => document.getElementById(target)?.scrollIntoView({ block: "start" }));
+    };
+    openIfTargeted();
+    window.addEventListener("hashchange", openIfTargeted);
+    return () => window.removeEventListener("hashchange", openIfTargeted);
+  }, [group, sectionId, ownId]);
+
   return (
-    <div className="group">
+    <div className="group" id={ownId}>
       <button
         type="button"
         className="group-head"

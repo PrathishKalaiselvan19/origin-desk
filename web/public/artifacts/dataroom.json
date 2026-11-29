@@ -1,0 +1,10 @@
+{
+  "file_count": 193,
+  "needs_ocr_count": 41,
+  "languages": {
+    "en": 114,
+    "fr": 9,
+    "es": 2
+  },
+  "source": "Data/_inventory.json"
+}

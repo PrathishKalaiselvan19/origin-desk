@@ -1,19 +1,11 @@
-import ReviewScreen from "@/components/ReviewScreen";
-import { getReview } from "@/lib/review";
+import type { Metadata } from "next";
+
+import PartView, { defaultPart, titleFor } from "@/components/desk/PartView";
+
+export function generateMetadata(): Metadata {
+  return { title: titleFor(defaultPart()) };
+}
 
 export default function Page() {
-  const review = getReview();
-
-  return (
-    <ReviewScreen
-      review={{
-        schema: review.schema,
-        part: review.part,
-        // Rendered into the page as text. Never read the clock during render.
-        generated_at: review.generated_at,
-        summary: review.summary,
-        sections: review.sections,
-      }}
-    />
-  );
+  return <PartView part={defaultPart()} />;
 }
