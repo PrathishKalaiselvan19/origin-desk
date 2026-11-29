@@ -59,6 +59,15 @@ network off, and cannot fail because a provider is down.
 
 ## Quick start
 
+> **The dataset is not in this repository.** `Data/` (the Avonbrook document room) and
+> `Instructions/` (the track brief) come from the K-Dub Hacks 2026 Track 2 organizers and
+> may not be redistributed, so both are git-ignored. Get them from the organizers and place
+> them at the repository root as `Data/` and `Instructions/`.
+>
+> Without `Data/` you can still run the website (`web/`) — it renders the pre-computed
+> review in `web/public/artifacts/` — and the unit tests. The pipeline, the golden-set score
+> and step 1 below need `Data/`; CI skips the golden-set score when it is missing.
+
 ```powershell
 py -3.12 -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt   # or see the list below

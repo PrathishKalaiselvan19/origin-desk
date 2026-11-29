@@ -35,8 +35,15 @@ jobs:
       # The referee. Fails the build if any must_pass assertion regresses.
       # Targets are reported but do not gate the build — they are what an
       # optimisation run is trying to improve.
+      # It runs the pipeline over Data/, which comes from the hackathon organizers
+      # and is not in this repository, so it skips itself when Data/ is absent.
       - name: Score against the golden set
+        if: hashFiles('Data/_inventory.json') != ''
         run: python tools/score.py --json
+
+      - name: Golden set skipped (no dataset)
+        if: hashFiles('Data/_inventory.json') == ''
+        run: echo "::notice title=Golden set skipped::Data/ is not in this repository (it comes from the K-Dub Hacks 2026 organizers), so the pipeline score did not run."
 
       - name: Upload review artifacts
         if: always()
