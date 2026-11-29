@@ -27,13 +27,15 @@ interface DeskShellProps {
   evidence: PassportModel;
   /** The full field-by-field evidence list, rendered on the server. */
   children: React.ReactNode;
+  /** Optional card shown right after the to-do list (e.g. discrepancies). */
+  belowTodo?: React.ReactNode;
 }
 
 /** Phones (under 700px) open evidence full-screen instead of jumping down the page. */
 const PHONE = "(max-width: 699px)";
 const isPhone = () => window.matchMedia(PHONE).matches;
 
-export default function DeskShell({ model, parts, fileCount, evidence, children }: DeskShellProps) {
+export default function DeskShell({ model, parts, fileCount, evidence, children, belowTodo }: DeskShellProps) {
   const { t } = useLang();
   const { user, canApprove } = useSession();
   const { entries, record } = useApprovals(model.part);
@@ -201,6 +203,8 @@ export default function DeskShell({ model, parts, fileCount, evidence, children 
           onReviewHs={onPhone({ kind: "hs" })}
           onReviewField={(task: FieldTask) => onPhone({ kind: "field", task })}
         />
+
+        {belowTodo}
 
         <InputsTable
           part={model.part}

@@ -1,9 +1,11 @@
 import { buildDesk } from "@/lib/desk";
+import { getDiscrepancies } from "@/lib/discrepancies";
 import { buildPassport } from "@/lib/passport";
 import { getDataRoom, getReview, listParts, partSlug } from "@/lib/review";
 
 import SectionBlock from "../SectionBlock";
 import DeskShell from "./DeskShell";
+import Discrepancies from "./Discrepancies";
 import SignInGate from "./SignIn";
 
 /** Server entry for one part: reads the artifact, derives the desk, renders it. */
@@ -20,6 +22,7 @@ export default function PartView({ part }: { part: string }) {
         parts={parts}
         fileCount={dataRoom?.file_count ?? null}
         evidence={buildPassport(review)}
+        belowTodo={<Discrepancies part={part} items={getDiscrepancies(part)} />}
       >
         {review.sections.map((section) => (
           <SectionBlock key={section.id} section={section} />
