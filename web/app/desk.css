@@ -1052,6 +1052,164 @@ a.step-link:hover .step-label {
   outline-offset: 2px;
 }
 
+.side-tips {
+  align-self: flex-start;
+  margin-top: -16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--brand-ink-2);
+  cursor: pointer;
+}
+
+.side-tips svg {
+  color: var(--accent);
+  flex: none;
+}
+
+.side-tips:hover {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.side-tips:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* ---------- onboarding tips ---------- */
+
+/* The target keeps its look; everything else dims behind an orange ring. */
+.tip-spot {
+  position: absolute;
+  z-index: 60;
+  border-radius: 4px;
+  pointer-events: none;
+  box-shadow:
+    0 0 0 3px var(--accent),
+    0 0 0 9999px rgba(34, 30, 51, 0.45);
+  transition:
+    top 200ms ease,
+    left 200ms ease,
+    width 200ms ease,
+    height 200ms ease;
+}
+
+.tip {
+  position: absolute;
+  z-index: 61;
+  box-sizing: border-box;
+  padding: 16px 18px 14px;
+  border-radius: 4px;
+  background: var(--brand);
+  color: #ffffff;
+  box-shadow: 0 10px 28px rgba(34, 30, 51, 0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tip-count {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+}
+
+.tip-title {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.tip-body {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--brand-ink-2);
+}
+
+.tip-actions {
+  margin-top: 8px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 14px;
+}
+
+.tip-skip {
+  border: 0;
+  background: none;
+  padding: 6px 2px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--brand-ink-3);
+  cursor: pointer;
+}
+
+.tip-skip:hover {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.tip-next {
+  height: 38px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--accent);
+  color: var(--brand);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.tip-next:hover {
+  background: #e4962a;
+}
+
+.tip-skip:focus-visible,
+.tip-next:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+/* The arrow: a rotated square in the bubble colour, on the side facing the target. */
+.tip-arrow {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  margin-left: -7px;
+  background: var(--brand);
+  transform: rotate(45deg);
+}
+
+.tip--above .tip-arrow {
+  bottom: -7px;
+}
+
+.tip--below .tip-arrow {
+  top: -7px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tip-spot {
+    transition: none;
+  }
+}
+
 /* ---------- sign-in ---------- */
 
 .gate-wait {

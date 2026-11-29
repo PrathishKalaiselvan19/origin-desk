@@ -27,7 +27,7 @@ export default function TodoList({ part, supplierTasks, fieldTasks, hs, hsChosen
   };
 
   return (
-    <section className="card" aria-labelledby="todo-title">
+    <section className="card" id="todo" aria-labelledby="todo-title">
       <h2 className="card-title" id="todo-title">
         {t.todoTitle(open)}
       </h2>

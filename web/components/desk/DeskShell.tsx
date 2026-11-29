@@ -1,5 +1,7 @@
 "use client";
 
+import { useEffect, useState } from "react";
+
 import { chosenBy, useApprovals, useHsChoice } from "@/lib/approvals";
 import type { DeskModel } from "@/lib/desk";
 import { useLang } from "@/lib/i18n";
@@ -10,6 +12,7 @@ import DropZone from "./DropZone";
 import HsDecision from "./HsDecision";
 import InputsTable from "./InputsTable";
 import LangToggle from "./LangToggle";
+import Onboarding, { type TipId, tipsSeen } from "./Onboarding";
 import Sidebar, { type Step } from "./Sidebar";
 import TodoList from "./TodoList";
 
@@ -31,6 +34,17 @@ export default function DeskShell({ model, parts, fileCount, children }: DeskShe
   );
 
   const hsChosenBy = chosenBy(entries, hsChosen)?.name ?? null;
+
+  // Onboarding: the desk only renders once someone is signed in, so this runs
+  // right after sign-in. Shown once per browser; the sidebar link replays it.
+  const tipSteps: TipId[] = model.hs ? ["verdict", "todo", "hs"] : ["verdict", "todo"];
+  const [tipStep, setTipStep] = useState<number | null>(null);
+  useEffect(() => {
+    if (tipsSeen()) return;
+    // Let fonts and layout settle so the first bubble lands on its target.
+    const timer = window.setTimeout(() => setTipStep(0), 400);
+    return () => window.clearTimeout(timer);
+  }, []);
 
   const chooseHs = (code: string | null) => {
     // Read-only users cannot decide, even if a disabled button were bypassed.
@@ -75,7 +89,14 @@ export default function DeskShell({ model, parts, fileCount, children }: DeskShe
 
   return (
     <div className="desk">
-      <Sidebar parts={parts} part={model.part} description={model.description} steps={steps} />
+      <Sidebar
+        parts={parts}
+        part={model.part}
+        description={model.description}
+        steps={steps}
+        onShowTips={() => setTipStep(0)}
+      />
+      <Onboarding part={model.part} steps={tipSteps} step={tipStep} onStep={setTipStep} />
 
       <main className="desk-main">
         <header className="desk-head">
@@ -86,7 +107,7 @@ export default function DeskShell({ model, parts, fileCount, children }: DeskShe
         <DropZone fileCount={fileCount} generatedAt={model.generatedAt} />
 
         <section className="answer" aria-label={t.answerLabel}>
-          <div className="card card--pad stat">
+          <div className="card card--pad stat" id="verdict">
             <span className="stat-label">{t.answerLabel}</span>
             <span className={openTasks > 0 ? "verdict verdict--no" : "verdict verdict--yes"}>
               {openTasks > 0 ? t.notYet : t.ready}

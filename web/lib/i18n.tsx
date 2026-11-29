@@ -161,6 +161,35 @@ const en = {
   evidenceDesc: "Every value, its status, and the page or cell it came from.",
   evidenceNote: "",
 
+  tips: {
+    count: (i: number, n: number) => `${i} / ${n}`,
+    skip: "Skip",
+    next: "Next",
+    done: "Got it",
+    replay: "Show tips again",
+    verdict: {
+      title: "Start with the answer",
+      body: (part: string) =>
+        `This card says whether ${part} can go to sign-off today, and how many items still stand in the way.`,
+    },
+    todo: {
+      title: "Work through your to-do list",
+      body: () =>
+        "Each item is something the documents can’t settle on their own: missing supplier proof, a conflict, or a claim nothing backs up. “Review” jumps straight to the evidence.",
+    },
+    hs: {
+      title: "Confirm the HS code",
+      body: () =>
+        "Your documents use different codes. We suggest the one most of them use; an approver confirms it, and the decision is logged with their name.",
+    },
+  } as {
+    count: (i: number, n: number) => string;
+    skip: string;
+    next: string;
+    done: string;
+    replay: string;
+  } & Record<"verdict" | "todo" | "hs", { title: string; body: (part: string) => string }>,
+
   scanPassport: "Scan to open on a phone",
   qrLabel: "QR code for the product passport",
 
@@ -310,6 +339,29 @@ const fr: Strings = {
   evidenceDesc: "Chaque valeur, son statut, et la page ou la cellule d’où elle provient.",
   evidenceNote:
     "Les noms de champs, les valeurs et les notes proviennent des documents et du pipeline; ils ne sont pas traduits.",
+
+  tips: {
+    count: (i, n) => `${i} / ${n}`,
+    skip: "Passer",
+    next: "Suivant",
+    done: "Compris",
+    replay: "Revoir les conseils",
+    verdict: {
+      title: "Commencez par la réponse",
+      body: (part) =>
+        `Cette carte indique si ${part} peut être signé aujourd’hui, et combien de points bloquent encore.`,
+    },
+    todo: {
+      title: "Avancez dans vos tâches",
+      body: () =>
+        "Chaque point est une chose que les documents ne règlent pas seuls : une preuve fournisseur manquante, un conflit ou une affirmation non appuyée. « Examiner » mène directement à la preuve.",
+    },
+    hs: {
+      title: "Confirmez le code SH",
+      body: () =>
+        "Vos documents utilisent des codes différents. Nous suggérons celui que la plupart utilisent; un approbateur le confirme, et la décision est consignée à son nom.",
+    },
+  },
 
   scanPassport: "Scannez pour l’ouvrir sur un téléphone",
   qrLabel: "Code QR du passeport produit",
