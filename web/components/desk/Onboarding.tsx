@@ -16,6 +16,21 @@ export const TIPS_SEEN_KEY = "origin-desk:tips-seen";
 
 export type TipId = "verdict" | "todo" | "hs";
 
+/** Where each tip points; the first one that is visible wins (phones hide #hs). */
+const TARGETS: Record<TipId, string[]> = {
+  verdict: ["verdict"],
+  todo: ["todo"],
+  hs: ["hs", "todo-hs"],
+};
+
+function findTarget(id: TipId): HTMLElement | null {
+  for (const candidate of TARGETS[id]) {
+    const element = document.getElementById(candidate);
+    if (element && element.getClientRects().length > 0) return element;
+  }
+  return null;
+}
+
 interface Placement {
   top: number;
   left: number;
@@ -73,7 +88,7 @@ export default function Onboarding({ part, steps, step, onStep }: OnboardingProp
   /** Measure the target and the bubble; return where the bubble goes (document coords). */
   const measure = useCallback((): Placement | null => {
     if (!id || !bubbleRef.current) return null;
-    const target = document.getElementById(id);
+    const target = findTarget(id);
     if (!target) return null;
 
     const rect = target.getBoundingClientRect();

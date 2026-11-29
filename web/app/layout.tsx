@@ -6,6 +6,7 @@ import { SessionProvider } from "@/lib/session";
 
 import "./globals.css";
 import "./desk.css";
+import "./mobile.css";
 
 const nunito = Nunito({ subsets: ["latin"], variable: "--font-nunito", display: "swap" });
 const jetbrains = JetBrains_Mono({

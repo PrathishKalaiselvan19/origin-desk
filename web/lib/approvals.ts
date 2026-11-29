@@ -9,7 +9,10 @@ import type { DemoUser, Role } from "./session";
  * undoing a decision adds an entry rather than deleting the earlier one.
  */
 
-export type ApprovalAction = "hs_set" | "hs_cleared";
+/** hs_ruling: the approver rejected a code and asked for a customs ruling instead. */
+export type ApprovalAction = "hs_set" | "hs_cleared" | "hs_ruling";
+
+const ACTIONS: readonly ApprovalAction[] = ["hs_set", "hs_cleared", "hs_ruling"];
 
 export interface ApprovalEntry {
   /** ISO timestamp, taken when the button was pressed. */
@@ -32,7 +35,7 @@ function isEntry(value: unknown): value is ApprovalEntry {
     typeof v.at === "string" &&
     typeof v.name === "string" &&
     typeof v.code === "string" &&
-    (v.action === "hs_set" || v.action === "hs_cleared")
+    ACTIONS.includes(v.action as ApprovalAction)
   );
 }
 
@@ -80,6 +83,27 @@ export function useHsChoice(part: string, valid: readonly string[]) {
 export function chosenBy(entries: readonly ApprovalEntry[], code: string | null): ApprovalEntry | null {
   const last = [...entries].reverse().find((entry) => entry.action === "hs_set" || entry.action === "hs_cleared");
   return last && last.action === "hs_set" && last.code === code ? last : null;
+}
+
+export interface PartApproval extends ApprovalEntry {
+  part: string;
+}
+
+/** Every part's log merged, newest first — for the Admin page. */
+export function useAllApprovals(parts: readonly string[]) {
+  const partsKey = parts.join("|");
+  const [entries, setEntries] = useState<PartApproval[]>([]);
+
+  useEffect(() => {
+    const merged = partsKey
+      .split("|")
+      .filter(Boolean)
+      .flatMap((part) => read(part).map((entry) => ({ ...entry, part })));
+    merged.sort((a, b) => b.at.localeCompare(a.at));
+    setEntries(merged);
+  }, [partsKey]);
+
+  return entries;
 }
 
 export function useApprovals(part: string) {

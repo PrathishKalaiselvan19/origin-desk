@@ -1,9 +1,16 @@
 "use client";
 
 import type { ApprovalEntry } from "@/lib/approvals";
-import { type Lang, useLang } from "@/lib/i18n";
+import { type Lang, type Strings, useLang } from "@/lib/i18n";
 
-function when(iso: string, lang: Lang): string {
+/** One log line, e.g. "Set HS code to 7326.90". Shared with the Admin page. */
+export function describeApproval(entry: ApprovalEntry, t: Strings): string {
+  if (entry.action === "hs_set") return t.logHsSet(entry.code);
+  if (entry.action === "hs_ruling") return t.logHsRuling(entry.code);
+  return t.logHsCleared(entry.code);
+}
+
+export function when(iso: string, lang: Lang): string {
   const date = new Date(iso);
   if (Number.isNaN(date.getTime())) return iso;
   return date.toLocaleString(lang === "fr" ? "fr-CA" : "en-CA", {
@@ -47,7 +54,7 @@ export default function ApprovalsLog({ entries }: { entries: ApprovalEntry[] }) 
                     <span className="log-role">{entry.role === "approver" ? t.roleApprover : t.roleViewer}</span>
                   </th>
                   <td>
-                    {entry.action === "hs_set" ? t.logHsSet(entry.code) : t.logHsCleared(entry.code)}
+                    {describeApproval(entry, t)}
                   </td>
                 </tr>
               ))}

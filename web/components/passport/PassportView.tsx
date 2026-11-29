@@ -3,98 +3,13 @@
 import { useId, useState } from "react";
 
 import QrCode from "@/components/QrCode";
+import SourceDetail, { where } from "@/components/SourceDetail";
 import LangToggle from "@/components/desk/LangToggle";
 import { chosenBy, useApprovals, useHsChoice } from "@/lib/approvals";
-import { docTypeLabel, fileName } from "@/lib/format";
+import { fileName } from "@/lib/format";
 import { countryLabel, longDate, missingItems, useLang } from "@/lib/i18n";
 import type { PassportModel } from "@/lib/passport";
 import type { Source } from "@/lib/types";
-
-const IMAGE_BASE = "/artifacts/";
-
-function pct(value: number): string {
-  return `${(value * 100).toFixed(2)}%`;
-}
-
-function where(source: Source, t: ReturnType<typeof useLang>["t"]): string {
-  if (source.sheet && source.cell) return t.pp.cell(source.sheet, source.cell);
-  if (typeof source.page === "number") return t.pp.page(source.page);
-  return "";
-}
-
-/** The page scan with the cited region outlined, or the quoted cell for spreadsheets. */
-function SourceDetail({ sources }: { sources: Source[] }) {
-  const { t } = useLang();
-  if (sources.length === 0) return <p className="pp-nosource">{t.pp.noSource}</p>;
-
-  const [primary, ...rest] = sources;
-  const box = primary.bbox && primary.bbox.length === 4 ? primary.bbox : null;
-
-  return (
-    <div className="pp-source">
-      <div className="pp-source-head">
-        <span className="pp-doctype">{docTypeLabel(primary.doc_type)}</span>
-        <span className="pp-file">{fileName(primary.path)}</span>
-        <span className="pp-where">{where(primary, t)}</span>
-      </div>
-
-      {primary.image ? (
-        <figure className="pp-shot">
-          <div className="pp-shot-frame">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={`${IMAGE_BASE}${primary.image}`}
-              alt={`${fileName(primary.path)} ${where(primary, t)}`}
-              loading="lazy"
-              decoding="async"
-            />
-            {box ? (
-              <span
-                className="pp-shot-box"
-                aria-hidden="true"
-                style={{
-                  left: pct(box[0]),
-                  top: pct(box[1]),
-                  width: pct(box[2] - box[0]),
-                  height: pct(box[3] - box[1]),
-                }}
-              />
-            ) : null}
-          </div>
-          <figcaption>
-            <a href={`${IMAGE_BASE}${primary.image}`} target="_blank" rel="noreferrer">
-              {t.pp.openPage}
-            </a>
-          </figcaption>
-        </figure>
-      ) : null}
-
-      <span className="pp-quoted">{t.pp.quoted}</span>
-      <blockquote className="pp-quote">{primary.snippet}</blockquote>
-
-      {rest.length > 0 ? (
-        <details className="pp-more">
-          <summary>{t.pp.moreSources(rest.length)}</summary>
-          <ul>
-            {rest.map((source, index) => (
-              <li key={`${source.path}-${source.page ?? source.cell ?? index}`}>
-                <span className="pp-doctype">{docTypeLabel(source.doc_type)}</span>{" "}
-                {source.image ? (
-                  <a href={`${IMAGE_BASE}${source.image}`} target="_blank" rel="noreferrer">
-                    {fileName(source.path)}
-                  </a>
-                ) : (
-                  fileName(source.path)
-                )}{" "}
-                <span className="pp-where">{where(source, t)}</span>
-              </li>
-            ))}
-          </ul>
-        </details>
-      ) : null}
-    </div>
-  );
-}
 
 interface LineProps {
   label: React.ReactNode;

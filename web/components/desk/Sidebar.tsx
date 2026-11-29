@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 
 import QrCode from "@/components/QrCode";
 import { useLang } from "@/lib/i18n";
-import { initials, useSession } from "@/lib/session";
+import { SideNav, SideUser } from "./SideParts";
 
 export type StepState = "done" | "current" | "todo";
 
@@ -49,8 +49,6 @@ function StepBody({ step, index }: { step: Step; index: number }) {
 export default function Sidebar({ parts, part, description, steps, onShowTips }: SidebarProps) {
   const router = useRouter();
   const { t } = useLang();
-  const { user, signOut } = useSession();
-  const isApprover = user?.role === "approver";
   const slug = parts.find((entry) => entry.part === part)?.slug;
   const passportPath = slug ? `/passport/${slug}` : null;
 
@@ -62,6 +60,8 @@ export default function Sidebar({ parts, part, description, steps, onShowTips }:
         </span>
         <span className="brand-name">Origin Desk</span>
       </div>
+
+      {slug ? <SideNav current="review" slug={slug} /> : null}
 
       <label className="side-field">
         {t.product}
@@ -125,20 +125,7 @@ export default function Sidebar({ parts, part, description, steps, onShowTips }:
         {t.tips.replay}
       </button>
 
-      {user ? (
-        <div className="side-user">
-          <span className={isApprover ? "avatar avatar--side" : "avatar avatar--side avatar--viewer"} aria-hidden="true">
-            {initials(isApprover ? user.name : t.viewerName)}
-          </span>
-          <span className="side-user-text">
-            <span className="side-user-name">{isApprover ? user.name : t.viewerName}</span>
-            <span className="side-user-role">{isApprover ? t.roleApprover : t.roleViewer}</span>
-          </span>
-          <button type="button" className="side-signout" onClick={signOut}>
-            {t.signOut}
-          </button>
-        </div>
-      ) : null}
+      <SideUser />
     </aside>
   );
 }

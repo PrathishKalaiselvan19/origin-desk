@@ -1,0 +1,1942 @@
+{
+ "source": "Data/_inventory.csv",
+ "summary": {
+  "files": 193,
+  "ocr": 41,
+  "french": 9,
+  "duplicates": 1,
+  "evidence": 11
+ },
+ "files": [
+  {
+   "name": "4500011234_Brennick_PO_2025.pdf",
+   "folder": "02_Sales/Brennick",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "evidence",
+   "duplicate_of": null
+  },
+  {
+   "name": "4500012877.pdf",
+   "folder": "02_Sales/Brennick",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "evidence",
+   "duplicate_of": null
+  },
+  {
+   "name": "INV-26-0877_Brennick.pdf",
+   "folder": "02_Sales/Brennick",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "evidence",
+   "duplicate_of": null
+  },
+  {
+   "name": "KF-104552.pdf",
+   "folder": "03_Purchasing/Kestwood",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "evidence",
+   "duplicate_of": null
+  },
+  {
+   "name": "INV-88412.pdf",
+   "folder": "03_Purchasing/Ridgeharbour",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "evidence",
+   "duplicate_of": null
+  },
+  {
+   "name": "inv88412_R1_scan.pdf",
+   "folder": "03_Purchasing/Ridgeharbour",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "scan_ocr",
+   "lang": null,
+   "status": "evidence",
+   "duplicate_of": null
+  },
+  {
+   "name": "MTR_Heat_418822_plate.pdf",
+   "folder": "03_Purchasing/Ridgeharbour",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "scan_ocr",
+   "lang": null,
+   "status": "evidence",
+   "duplicate_of": null
+  },
+  {
+   "name": "AMB_Series_Engineering_BOMs_2026.xlsx",
+   "folder": "04_Engineering/BOMs",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "evidence",
+   "duplicate_of": null
+  },
+  {
+   "name": "APW-CUSMA-2026-01_Certification_Brennick.pdf",
+   "folder": "05_Trade/CUSMA",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "evidence",
+   "duplicate_of": null
+  },
+  {
+   "name": "Origin_Tracker_DRAFT_Kelsey.xlsx",
+   "folder": "05_Trade/CUSMA",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "evidence",
+   "duplicate_of": null
+  },
+  {
+   "name": "Section232_Response_Brennick_Apr2026.xlsx",
+   "folder": "05_Trade/CUSMA",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "evidence",
+   "duplicate_of": null
+  },
+  {
+   "name": "Avonbrook_Company_Profile_2026.pdf",
+   "folder": "01_Company/Profile",
+   "ext": ".pdf",
+   "pages": 3,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "capability-statement-2026-DRAFT.docx",
+   "folder": "01_Company/Profile",
+   "ext": ".docx",
+   "pages": null,
+   "read_as": "word",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Capability_Statement_2025.pdf",
+   "folder": "01_Company/Profile",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Org_Chart_Nov2026.pdf",
+   "folder": "01_Company/Profile",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "orgchart_old_2025.png",
+   "folder": "01_Company/Profile",
+   "ext": ".png",
+   "pages": null,
+   "read_as": "photo_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Brennick_CUSMA_cert_request_Aug2026.eml",
+   "folder": "02_Sales/Brennick",
+   "ext": ".eml",
+   "pages": null,
+   "read_as": "email",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Brennick_envelope_sketch.png",
+   "folder": "02_Sales/Brennick",
+   "ext": ".png",
+   "pages": null,
+   "read_as": "photo_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Brennick_volume_reduction_notice.eml",
+   "folder": "02_Sales/Brennick",
+   "ext": ".eml",
+   "pages": null,
+   "read_as": "email",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "FW_Bracket_envelope_sketch_AMB240.eml",
+   "folder": "02_Sales/Brennick",
+   "ext": ".eml",
+   "pages": null,
+   "read_as": "email",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Internal_FW_Brennick_tariffs_DONT_PANIC.eml",
+   "folder": "02_Sales/Brennick",
+   "ext": ".eml",
+   "pages": null,
+   "read_as": "email",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Price_Surcharge_Letter_Brennick_Jul2025.docx",
+   "folder": "02_Sales/Brennick",
+   "ext": ".docx",
+   "pages": null,
+   "read_as": "word",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Q-25-112_Quote_AMB-240.pdf",
+   "folder": "02_Sales/Brennick",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "RE_Section232_data_request_Apr2026.eml",
+   "folder": "02_Sales/Brennick",
+   "ext": ".eml",
+   "pages": null,
+   "read_as": "email",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "RE_Steel_tariffs_impact_Mar2025.eml",
+   "folder": "02_Sales/Brennick",
+   "ext": ".eml",
+   "pages": null,
+   "read_as": "email",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "AP_Invoice_Register_2026.xlsx",
+   "folder": "03_Purchasing/AP",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Approved_Supplier_List_2025-11.xlsx",
+   "folder": "03_Purchasing/AP",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "PO_Log_2025-2026.xlsx",
+   "folder": "03_Purchasing/AP",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "vendor_master_export.csv",
+   "folder": "03_Purchasing/AP",
+   "ext": ".csv",
+   "pages": null,
+   "read_as": "csv",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Bon_de_livraison_BL-26-0611.jpg",
+   "folder": "03_Purchasing/Alumarel_FR",
+   "ext": ".jpg",
+   "pages": null,
+   "read_as": "photo_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Certificat_ISO9001_Alumarel.pdf",
+   "folder": "03_Purchasing/Alumarel_FR",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "scan_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Certificat_usine_CU-25-0187.pdf",
+   "folder": "03_Purchasing/Alumarel_FR",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "fr",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Certificat_usine_CU-26-0611.pdf",
+   "folder": "03_Purchasing/Alumarel_FR",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "fr",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Confirmation_commande_courriel.eml",
+   "folder": "03_Purchasing/Alumarel_FR",
+   "ext": ".eml",
+   "pages": null,
+   "read_as": "email",
+   "lang": "fr",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Facture_FA-25-0102.pdf",
+   "folder": "03_Purchasing/Alumarel_FR",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "fr",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Facture_FA-26-0233.pdf",
+   "folder": "03_Purchasing/Alumarel_FR",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "fr",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Facture_FA-26-0418.pdf",
+   "folder": "03_Purchasing/Alumarel_FR",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "fr",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "facture_FA-26-0502_scan.pdf",
+   "folder": "03_Purchasing/Alumarel_FR",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "scan_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Fiche_technique_6061-T6_rev2025.pdf",
+   "folder": "03_Purchasing/Alumarel_FR",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "fr",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Fiche_technique_6061-T6_rev2026-05.pdf",
+   "folder": "03_Purchasing/Alumarel_FR",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "fr",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Lettre_renouvellement_ISO_reporte.pdf",
+   "folder": "03_Purchasing/Alumarel_FR",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "fr",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "BAY-30871.pdf",
+   "folder": "03_Purchasing/Bayline",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "BAY-31544.pdf",
+   "folder": "03_Purchasing/Bayline",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "BAY-32210.pdf",
+   "folder": "03_Purchasing/Bayline",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "BAY-33019.pdf",
+   "folder": "03_Purchasing/Bayline",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Bayline_packing_slip_Jan2026_scan.pdf",
+   "folder": "03_Purchasing/Bayline",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "scan_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Bayline_Supplier_Declaration_May2026.pdf",
+   "folder": "03_Purchasing/Bayline",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "gusset_carton_label.jpg",
+   "folder": "03_Purchasing/Bayline",
+   "ext": ".jpg",
+   "pages": null,
+   "read_as": "photo_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "jorvantek_carton_photo.jpg",
+   "folder": "03_Purchasing/Jorvantek",
+   "ext": ".jpg",
+   "pages": null,
+   "read_as": "photo_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Jorvantek_Company_Brochure.pdf",
+   "folder": "03_Purchasing/Jorvantek",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Jorvantek_packing_list_26014.pdf",
+   "folder": "03_Purchasing/Jorvantek",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "JVT-CI-26014.pdf",
+   "folder": "03_Purchasing/Jorvantek",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "JVT-CI-26088.pdf",
+   "folder": "03_Purchasing/Jorvantek",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "RE_Quote_clevis_kits.eml",
+   "folder": "03_Purchasing/Jorvantek",
+   "ext": ".eml",
+   "pages": null,
+   "read_as": "email",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Kestwood_Cert_of_Conformance_lot_K26-311.pdf",
+   "folder": "03_Purchasing/Kestwood",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Kestwood_CUSMA_Certification_2026.pdf",
+   "folder": "03_Purchasing/Kestwood",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Kestwood_ISO9001.pdf",
+   "folder": "03_Purchasing/Kestwood",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "KF-108913.pdf",
+   "folder": "03_Purchasing/Kestwood",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "PO-26-0098_Kestwood.pdf",
+   "folder": "03_Purchasing/Kestwood",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "QIS-INV-55120.pdf",
+   "folder": "03_Purchasing/Quillmont",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "QIS-INV-57731.pdf",
+   "folder": "03_Purchasing/Quillmont",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "INV-87990.pdf",
+   "folder": "03_Purchasing/Ridgeharbour",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "INV-88105_stainless.pdf",
+   "folder": "03_Purchasing/Ridgeharbour",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "MTR_2K4417_304_SS.jpg",
+   "folder": "03_Purchasing/Ridgeharbour",
+   "ext": ".jpg",
+   "pages": null,
+   "read_as": "photo_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "MTR_B71204_tube.pdf",
+   "folder": "03_Purchasing/Ridgeharbour",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "scan_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "PO-26-0137_Ridgeharbour.pdf",
+   "folder": "03_Purchasing/Ridgeharbour",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Ridgeharbour_packing_slip_Sep2026.jpg",
+   "folder": "03_Purchasing/Ridgeharbour",
+   "ext": ".jpg",
+   "pages": null,
+   "read_as": "photo_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Ridgeharbour_Statement_Oct2026.pdf",
+   "folder": "03_Purchasing/Ridgeharbour",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Factura_VAL-A-2291.pdf",
+   "folder": "03_Purchasing/Valdora",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "es",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "PO-25-0198_Valdora.pdf",
+   "folder": "03_Purchasing/Valdora",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Valdora_CUSMA_Certification_2026.pdf",
+   "folder": "03_Purchasing/Valdora",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Valdora_ISO9001_MX-EX-7720.pdf",
+   "folder": "03_Purchasing/Valdora",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "es",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Valdora_packing_list_Aug2026.pdf",
+   "folder": "03_Purchasing/Valdora",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "scan_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Valdora_Supplier_Questionnaire.docx",
+   "folder": "03_Purchasing/Valdora",
+   "ext": ".docx",
+   "pages": null,
+   "read_as": "word",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "AMB-240_BOM_RevB_printout.pdf",
+   "folder": "04_Engineering/BOMs",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "scan_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "AMB_Series_Costing_2026.xlsx",
+   "folder": "04_Engineering/BOMs",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "ERP_BOM_Export_AMB-220_RevB.csv",
+   "folder": "04_Engineering/BOMs",
+   "ext": ".csv",
+   "pages": null,
+   "read_as": "csv",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "AMB-210-D01_RevD.pdf",
+   "folder": "04_Engineering/Drawings",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "AMB-220-D01_RevB.pdf",
+   "folder": "04_Engineering/Drawings",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "AMB-220-D01_RevC.pdf",
+   "folder": "04_Engineering/Drawings",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "AMB-230-D01_RevA.pdf",
+   "folder": "04_Engineering/Drawings",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "AMB-240-D01_RevB.pdf",
+   "folder": "04_Engineering/Drawings",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "AMB-250-D01_RevC.pdf",
+   "folder": "04_Engineering/Drawings",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Drawing_Register.xlsx",
+   "folder": "04_Engineering/Drawings",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Routings_AMB-2xx.xlsx",
+   "folder": "04_Engineering/Routings",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "AMB-230_Product_Spec_Sheet.pdf",
+   "folder": "04_Engineering/Specs",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "AMB_part_photo_01.jpg",
+   "folder": "04_Engineering/Specs",
+   "ext": ".jpg",
+   "pages": null,
+   "read_as": "photo_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "AMB_part_photo_02.jpg",
+   "folder": "04_Engineering/Specs",
+   "ext": ".jpg",
+   "pages": null,
+   "read_as": "photo_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "AMB_part_photo_03.jpg",
+   "folder": "04_Engineering/Specs",
+   "ext": ".jpg",
+   "pages": null,
+   "read_as": "photo_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "AMB_Series_Product_Overview.pdf",
+   "folder": "04_Engineering/Specs",
+   "ext": ".pdf",
+   "pages": 2,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "ECN-26-003_AMB-220_RevC.pdf",
+   "folder": "04_Engineering/Specs",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Wen_HS_notes.docx",
+   "folder": "04_Engineering/Specs",
+   "ext": ".docx",
+   "pages": null,
+   "read_as": "word",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "EGB_Client_Bulletin_Section338.pdf",
+   "folder": "05_Trade/Broker",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "EGB_Invoice_Duty_Summary_Sep2026.pdf",
+   "folder": "05_Trade/Broker",
+   "ext": ".pdf",
+   "pages": 2,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "RE_surtax_remission_question.eml",
+   "folder": "05_Trade/Broker",
+   "ext": ".eml",
+   "pages": null,
+   "read_as": "email",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "EDI810_INV-26-0877.edi",
+   "folder": "05_Trade/EDI",
+   "ext": ".edi",
+   "pages": null,
+   "read_as": "edi",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "EDI810_INV-26-0877_resend_ERROR.txt",
+   "folder": "05_Trade/EDI",
+   "ext": ".txt",
+   "pages": null,
+   "read_as": "text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "EDI850_Brennick_4500012877.edi",
+   "folder": "05_Trade/EDI",
+   "ext": ".edi",
+   "pages": null,
+   "read_as": "edi",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "EDI855_ack_4500012877.edi",
+   "folder": "05_Trade/EDI",
+   "ext": ".edi",
+   "pages": null,
+   "read_as": "edi",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "EDI856_ASN_SO-26-0391.edi",
+   "folder": "05_Trade/EDI",
+   "ext": ".edi",
+   "pages": null,
+   "read_as": "edi",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "DPP_Data_Draft_AMB-230_Paul.xlsx",
+   "folder": "05_Trade/EU_DPP",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Fiche_technique_EN_summary_Paul.docx",
+   "folder": "05_Trade/EU_DPP",
+   "ext": ".docx",
+   "pages": null,
+   "read_as": "word",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Meg_tariff_worries_Jan2027.eml",
+   "folder": "05_Trade/Tariffs_2026",
+   "ext": ".eml",
+   "pages": null,
+   "read_as": "email",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Harrowgate_Supplier_Audit_Report_2026-06-18.pdf",
+   "folder": "06_Quality/Records/Audits",
+   "ext": ".pdf",
+   "pages": 3,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Internal_Audit_Schedule_2026.xlsx",
+   "folder": "06_Quality/Records/Audits",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Calibration_Register_2026.xlsx",
+   "folder": "06_Quality/Records/Calibration",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Calvero_Cert_AV-CAL-002.pdf",
+   "folder": "06_Quality/Records/Calibration",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Calvero_Cert_AV-CAL-004.pdf",
+   "folder": "06_Quality/Records/Calibration",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Calvero_Cert_AV-CAL-010.pdf",
+   "folder": "06_Quality/Records/Calibration",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "overdue_sticker_torque_wrench.jpg",
+   "folder": "06_Quality/Records/Calibration",
+   "ext": ".jpg",
+   "pages": null,
+   "read_as": "photo_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "FAI_AMB-230_CMM_printout.pdf",
+   "folder": "06_Quality/Records/Inspection",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "scan_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Final_Inspection_AMB-220_J-26-0533.pdf",
+   "folder": "06_Quality/Records/Inspection",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "scan_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Oven_Log_Jun-Jul2026.jpg",
+   "folder": "06_Quality/Records/Inspection",
+   "ext": ".jpg",
+   "pages": null,
+   "read_as": "photo_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "receiving_log_2026.xlsx",
+   "folder": "06_Quality/Records/Inspection",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Receiving_Log_Sep2026_page1.jpg",
+   "folder": "06_Quality/Records/Inspection",
+   "ext": ".jpg",
+   "pages": null,
+   "read_as": "photo_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Shift_Notes_week38.docx",
+   "folder": "06_Quality/Records/Inspection",
+   "ext": ".docx",
+   "pages": null,
+   "read_as": "word",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Traveller_J-26-0412.jpg",
+   "folder": "06_Quality/Records/Inspection",
+   "ext": ".jpg",
+   "pages": null,
+   "read_as": "photo_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Management_Review_2026-06-25.ics",
+   "folder": "06_Quality/Records/Mgmt_Review",
+   "ext": ".ics",
+   "pages": null,
+   "read_as": "calendar",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "MR_Agenda_June2026.docx",
+   "folder": "06_Quality/Records/Mgmt_Review",
+   "ext": ".docx",
+   "pages": null,
+   "read_as": "word",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "CAR-26-011_Harrowgate_audit.docx",
+   "folder": "06_Quality/Records/NCR_CAR",
+   "ext": ".docx",
+   "pages": null,
+   "read_as": "word",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "CC-26-007_investigation_notes.docx",
+   "folder": "06_Quality/Records/NCR_CAR",
+   "ext": ".docx",
+   "pages": null,
+   "read_as": "word",
+   "lang": "en",
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "NCR-26-006_gusset_misfit.pdf",
+   "folder": "06_Quality/Records/NCR_CAR",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "scan_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "NCR_Log_2025-2026.xlsx",
+   "folder": "06_Quality/Records/NCR_CAR",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Supplier_Eval_Valdora_2025.pdf",
+   "folder": "06_Quality/Records/Supplier_Eval",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "scan_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Orientation_Checklist_HFortin_2023.pdf",
+   "folder": "06_Quality/Records/Training",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "scan_ocr",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Training_Matrix_2026.xlsx",
+   "folder": "06_Quality/Records/Training",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "in_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Copy_of_Equipment_List_2026.xlsx",
+   "folder": "99_Misc",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "duplicate",
+   "duplicate_of": "01_Company/Equipment/Equipment_List_2026.xlsx"
+  },
+  {
+   "name": "KDub_ShivaTiwari_Intro_Presentation.pdf",
+   "folder": "",
+   "ext": ".pdf",
+   "pages": 10,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "KDubHacks2026_Manufacturing_AI_Participant_FAQ.pdf",
+   "folder": "",
+   "ext": ".pdf",
+   "pages": 7,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "equipment_list_2024_v2.xlsx",
+   "folder": "01_Company/Equipment",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Equipment_List_2026.xlsx",
+   "folder": "01_Company/Equipment",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "out_scope",
+   "duplicate_of": "99_Misc/Copy_of_Equipment_List_2026.xlsx"
+  },
+  {
+   "name": "IMG_20250920_1042.jpg",
+   "folder": "01_Company/Equipment",
+   "ext": ".jpg",
+   "pages": null,
+   "read_as": "photo_ocr",
+   "lang": null,
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "IMG_20260610_1012.jpg",
+   "folder": "01_Company/Equipment",
+   "ext": ".jpg",
+   "pages": null,
+   "read_as": "photo_ocr",
+   "lang": null,
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "IMG_20260610_1022.jpg",
+   "folder": "01_Company/Equipment",
+   "ext": ".jpg",
+   "pages": null,
+   "read_as": "photo_ocr",
+   "lang": null,
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "IMG_20260610_1032.jpg",
+   "folder": "01_Company/Equipment",
+   "ext": ".jpg",
+   "pages": null,
+   "read_as": "photo_ocr",
+   "lang": null,
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "R2_robot_cell_out_of_service.jpg",
+   "folder": "01_Company/Equipment",
+   "ext": ".jpg",
+   "pages": null,
+   "read_as": "photo_ocr",
+   "lang": null,
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "CGL_Insurance_Certificate_2025-2026.pdf",
+   "folder": "01_Company/Prequal_Certs",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Harrowgate_Contractor_Prequal_Form_2026.pdf",
+   "folder": "01_Company/Prequal_Certs",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "scan_ocr",
+   "lang": null,
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Morales_supervisor_qual_photo.jpg",
+   "folder": "01_Company/Prequal_Certs",
+   "ext": ".jpg",
+   "pages": null,
+   "read_as": "photo_ocr",
+   "lang": null,
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "RE_Insurance_renewal_status.eml",
+   "folder": "01_Company/Prequal_Certs",
+   "ext": ".eml",
+   "pages": null,
+   "read_as": "email",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "WCA_W47-1_Company_Certificate_2026.pdf",
+   "folder": "01_Company/Prequal_Certs",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Workplace_Insurance_Clearance_Tracker.xlsx",
+   "folder": "01_Company/Prequal_Certs",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "customer_list_export.csv",
+   "folder": "02_Sales",
+   "ext": ".csv",
+   "pages": null,
+   "read_as": "csv",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Sales_Pipeline_2026.xlsx",
+   "folder": "02_Sales",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "CC-26-007_flaking_photo.jpg",
+   "folder": "02_Sales/Harrowgate",
+   "ext": ".jpg",
+   "pages": null,
+   "read_as": "photo_ocr",
+   "lang": null,
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Complaint_CC-26-007_coating_adhesion.eml",
+   "folder": "02_Sales/Harrowgate",
+   "ext": ".eml",
+   "pages": null,
+   "read_as": "email",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "HAG-PO-118402_Blanket_2025.pdf",
+   "folder": "02_Sales/Harrowgate",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "HAG-PO-121977_blanket2026.pdf",
+   "folder": "02_Sales/Harrowgate",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Harrowgate_Supplier_Scorecard_Q3-2026.xlsx",
+   "folder": "02_Sales/Harrowgate",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "INV-26-0598.pdf",
+   "folder": "02_Sales/Harrowgate",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "RE_RE_CAR-26-011_followup.eml",
+   "folder": "02_Sales/Harrowgate",
+   "ext": ".eml",
+   "pages": null,
+   "read_as": "email",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "SO-26-0004_Order_Ack_Harrowgate.pdf",
+   "folder": "02_Sales/Harrowgate",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "DPP_data_request_AMB-230_LH.eml",
+   "folder": "02_Sales/LindqvistHaag",
+   "ext": ".eml",
+   "pages": null,
+   "read_as": "email",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "LH-BE-2026-0311.pdf",
+   "folder": "02_Sales/LindqvistHaag",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "RE_DPP_data_lot_level_followup.eml",
+   "folder": "02_Sales/LindqvistHaag",
+   "ext": ".eml",
+   "pages": null,
+   "read_as": "email",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "SO-26-0388_Ack_LH.pdf",
+   "folder": "02_Sales/LindqvistHaag",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "AMB_Price_List_2026.xlsx",
+   "folder": "02_Sales/Quotes",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Q-26-044_misc_customer_weldment.pdf",
+   "folder": "02_Sales/Quotes",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Ashcombe_Certification_Quote_2026-11.pdf",
+   "folder": "06_Quality/ISO_Project",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "ISO_Project_Plan.xlsx",
+   "folder": "06_Quality/ISO_Project",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "ISO_Status_Memo_to_Meg_Nov2026.docx",
+   "folder": "06_Quality/ISO_Project",
+   "ext": ".docx",
+   "pages": null,
+   "read_as": "word",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Meridale_final_email_Sep2025.eml",
+   "folder": "06_Quality/ISO_Project",
+   "ext": ".eml",
+   "pages": null,
+   "read_as": "email",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Meridale_Gap_Assessment_Report_2025-03.pdf",
+   "folder": "06_Quality/ISO_Project",
+   "ext": ".pdf",
+   "pages": 8,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "QM-001_Quality_Manual_v0-3_DRAFT.docx",
+   "folder": "06_Quality/Manual",
+   "ext": ".docx",
+   "pages": null,
+   "read_as": "word",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "QM-001_v0-2.docx",
+   "folder": "06_Quality/Manual",
+   "ext": ".docx",
+   "pages": null,
+   "read_as": "word",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Quality_Manual_v0-1_FINAL.docx",
+   "folder": "06_Quality/Manual",
+   "ext": ".docx",
+   "pages": null,
+   "read_as": "word",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Quality_Objectives_2025.xlsx",
+   "folder": "06_Quality/Manual",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Quality_Policy_signed_2025.pdf",
+   "folder": "06_Quality/Manual",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "scan_ocr",
+   "lang": null,
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "QP-01_Control_of_Documented_Information_DRAFT_v0-2.docx",
+   "folder": "06_Quality/Procedures",
+   "ext": ".docx",
+   "pages": null,
+   "read_as": "word",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "QP-02_Internal_Audit_DRAFT_v0-1.docx",
+   "folder": "06_Quality/Procedures",
+   "ext": ".docx",
+   "pages": null,
+   "read_as": "word",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "QP-04_Nonconformity_and_Corrective_Action_RevA.docx",
+   "folder": "06_Quality/Procedures",
+   "ext": ".docx",
+   "pages": null,
+   "read_as": "word",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "QP-05_Purchasing_and_Supplier_Evaluation_RevA.docx",
+   "folder": "06_Quality/Procedures",
+   "ext": ".docx",
+   "pages": null,
+   "read_as": "word",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "QP-06_Receiving_Inspection_RevA.docx",
+   "folder": "06_Quality/Procedures",
+   "ext": ".docx",
+   "pages": null,
+   "read_as": "word",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "QP-07_Calibration_Control_RevA.docx",
+   "folder": "06_Quality/Procedures",
+   "ext": ".docx",
+   "pages": null,
+   "read_as": "word",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "QP-08_Training_and_Competence_DRAFT.docx",
+   "folder": "06_Quality/Procedures",
+   "ext": ".docx",
+   "pages": null,
+   "read_as": "word",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "QP-10_Production_Control_and_Traceability_DRAFT.docx",
+   "folder": "06_Quality/Procedures",
+   "ext": ".docx",
+   "pages": null,
+   "read_as": "word",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "QP-11_Welding_Control_RevA.docx",
+   "folder": "06_Quality/Procedures",
+   "ext": ".docx",
+   "pages": null,
+   "read_as": "word",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "QP-12_Final_Inspection_and_Release_RevA.docx",
+   "folder": "06_Quality/Procedures",
+   "ext": ".docx",
+   "pages": null,
+   "read_as": "word",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "WPDS-07_Rev2.pdf",
+   "folder": "06_Quality/Procedures/Welding",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "WPDS-07_Rev2_shopcopy.pdf",
+   "folder": "06_Quality/Procedures/Welding",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "scan_ocr",
+   "lang": null,
+   "status": "out_scope",
+   "duplicate_of": null
+  },
+  {
+   "name": "Crane_Inspection_2026.pdf",
+   "folder": "99_Misc",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "misc",
+   "duplicate_of": null
+  },
+  {
+   "name": "Fantasy_Hockey_Pool_2025-26.xlsx",
+   "folder": "99_Misc",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "misc",
+   "duplicate_of": null
+  },
+  {
+   "name": "Holiday_Party_2025.eml",
+   "folder": "99_Misc",
+   "ext": ".eml",
+   "pages": null,
+   "read_as": "email",
+   "lang": "en",
+   "status": "misc",
+   "duplicate_of": null
+  },
+  {
+   "name": "HR_export_contacts_DO_NOT_SHARE.xlsx",
+   "folder": "99_Misc",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "misc",
+   "duplicate_of": null
+  },
+  {
+   "name": "HTX-90_hitch_plate_2019.pdf",
+   "folder": "99_Misc",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "scan_ocr",
+   "lang": null,
+   "status": "misc",
+   "duplicate_of": null
+  },
+  {
+   "name": "HTX90_pricelist_2019.xlsx",
+   "folder": "99_Misc",
+   "ext": ".xlsx",
+   "pages": null,
+   "read_as": "spreadsheet",
+   "lang": null,
+   "status": "misc",
+   "duplicate_of": null
+  },
+  {
+   "name": "Lunch_order_Friday.eml",
+   "folder": "99_Misc",
+   "ext": ".eml",
+   "pages": null,
+   "read_as": "email",
+   "lang": "en",
+   "status": "misc",
+   "duplicate_of": null
+  },
+  {
+   "name": "New_Text_Document.txt",
+   "folder": "99_Misc",
+   "ext": ".txt",
+   "pages": null,
+   "read_as": "text",
+   "lang": "en",
+   "status": "misc",
+   "duplicate_of": null
+  },
+  {
+   "name": "pallets_of_steel_receiving.jpg",
+   "folder": "99_Misc",
+   "ext": ".jpg",
+   "pages": null,
+   "read_as": "photo_ocr",
+   "lang": null,
+   "status": "misc",
+   "duplicate_of": null
+  },
+  {
+   "name": "Parking_lot_memo.docx",
+   "folder": "99_Misc",
+   "ext": ".docx",
+   "pages": null,
+   "read_as": "word",
+   "lang": "en",
+   "status": "misc",
+   "duplicate_of": null
+  },
+  {
+   "name": "Quillmont_Promo_Flyer.pdf",
+   "folder": "99_Misc",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "pdf_text",
+   "lang": "en",
+   "status": "misc",
+   "duplicate_of": null
+  },
+  {
+   "name": "scan0001.pdf",
+   "folder": "99_Misc",
+   "ext": ".pdf",
+   "pages": 1,
+   "read_as": "scan_ocr",
+   "lang": null,
+   "status": "misc",
+   "duplicate_of": null
+  },
+  {
+   "name": "Screenshot_2026-08-25.png",
+   "folder": "99_Misc",
+   "ext": ".png",
+   "pages": null,
+   "read_as": "photo_ocr",
+   "lang": null,
+   "status": "misc",
+   "duplicate_of": null
+  }
+ ]
+}

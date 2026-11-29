@@ -1,4 +1,5 @@
 import { buildDesk } from "@/lib/desk";
+import { buildPassport } from "@/lib/passport";
 import { getDataRoom, getReview, listParts, partSlug } from "@/lib/review";
 
 import SectionBlock from "../SectionBlock";
@@ -14,7 +15,12 @@ export default function PartView({ part }: { part: string }) {
 
   return (
     <SignInGate>
-      <DeskShell model={model} parts={parts} fileCount={dataRoom?.file_count ?? null}>
+      <DeskShell
+        model={model}
+        parts={parts}
+        fileCount={dataRoom?.file_count ?? null}
+        evidence={buildPassport(review)}
+      >
         {review.sections.map((section) => (
           <SectionBlock key={section.id} section={section} />
         ))}

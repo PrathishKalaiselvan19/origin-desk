@@ -10,13 +10,25 @@ interface TodoListProps {
   hs: HsChoice | null;
   hsChosen: string | null;
   hsChosenBy: string | null;
+  /** Phone hooks: open the evidence full-screen instead of following the link. */
+  onReviewHs?: (event: React.MouseEvent) => void;
+  onReviewField?: (task: FieldTask) => (event: React.MouseEvent) => void;
 }
 
 function mailto(subject: string, body: string): string {
   return `mailto:?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
 
-export default function TodoList({ part, supplierTasks, fieldTasks, hs, hsChosen, hsChosenBy }: TodoListProps) {
+export default function TodoList({
+  part,
+  supplierTasks,
+  fieldTasks,
+  hs,
+  hsChosen,
+  hsChosenBy,
+  onReviewHs,
+  onReviewField,
+}: TodoListProps) {
   const { t, lang } = useLang();
   const open = supplierTasks.length + fieldTasks.length + (hs && !hsChosen ? 1 : 0);
   let first = true;
@@ -55,7 +67,7 @@ export default function TodoList({ part, supplierTasks, fieldTasks, hs, hsChosen
         })}
 
         {hs ? (
-          <li className={`todo-item${hsChosen ? " todo-item--done" : lead()}`}>
+          <li id="todo-hs" className={`todo-item${hsChosen ? " todo-item--done" : lead()}`}>
             <span className="todo-text">
               <span className="todo-title">{t.hsTaskTitle}</span>
               <span className="todo-detail">
@@ -67,7 +79,7 @@ export default function TodoList({ part, supplierTasks, fieldTasks, hs, hsChosen
             {hsChosen ? (
               <span className="done-tag">{t.done}</span>
             ) : (
-              <a className="btn btn--ghost" href="#hs">
+              <a className="btn btn--ghost" href="#hs" onClick={onReviewHs}>
                 {t.review}
               </a>
             )}
@@ -82,7 +94,7 @@ export default function TodoList({ part, supplierTasks, fieldTasks, hs, hsChosen
                 <span className="todo-title">{copy ? copy.title : t.fieldTaskFallback(task.label)}</span>
                 <span className="todo-detail">{copy && task.value ? copy.detail(task.value) : task.note}</span>
               </span>
-              <a className="btn btn--ghost" href={`#${task.anchor}`}>
+              <a className="btn btn--ghost" href={`#${task.anchor}`} onClick={onReviewField?.(task)}>
                 {t.review}
               </a>
             </li>

@@ -1,17 +1,20 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 
 import { chosenBy, useApprovals, useHsChoice } from "@/lib/approvals";
-import type { DeskModel } from "@/lib/desk";
+import type { DeskModel, FieldTask } from "@/lib/desk";
 import { useLang } from "@/lib/i18n";
+import type { PassportModel } from "@/lib/passport";
 import { useSession } from "@/lib/session";
 
 import ApprovalsLog from "./ApprovalsLog";
 import DropZone from "./DropZone";
+import EvidenceSheet, { type Sheet } from "./EvidenceSheet";
 import HsDecision from "./HsDecision";
 import InputsTable from "./InputsTable";
 import LangToggle from "./LangToggle";
+import { MobileBar, MobileFooter } from "./MobileParts";
 import Onboarding, { type TipId, tipsSeen } from "./Onboarding";
 import Sidebar, { type Step } from "./Sidebar";
 import TodoList from "./TodoList";
@@ -20,11 +23,17 @@ interface DeskShellProps {
   model: DeskModel;
   parts: { part: string; slug: string }[];
   fileCount: number | null;
+  /** Sources per HS option and per input, for the phone evidence sheets. */
+  evidence: PassportModel;
   /** The full field-by-field evidence list, rendered on the server. */
   children: React.ReactNode;
 }
 
-export default function DeskShell({ model, parts, fileCount, children }: DeskShellProps) {
+/** Phones (under 700px) open evidence full-screen instead of jumping down the page. */
+const PHONE = "(max-width: 699px)";
+const isPhone = () => window.matchMedia(PHONE).matches;
+
+export default function DeskShell({ model, parts, fileCount, evidence, children }: DeskShellProps) {
   const { t } = useLang();
   const { user, canApprove } = useSession();
   const { entries, record } = useApprovals(model.part);
@@ -53,6 +62,49 @@ export default function DeskShell({ model, parts, fileCount, children }: DeskShe
     else if (hsChosen) record(user, "hs_cleared", hsChosen);
     setHsChosen(code);
   };
+
+  const rejectHs = (code: string) => {
+    if (!canApprove || !user) return;
+    record(user, "hs_ruling", code);
+  };
+
+  // Phone evidence: one full-screen sheet at a time, or the full field list.
+  const [sheet, setSheet] = useState<Sheet | null>(null);
+  const [allOpen, setAllOpen] = useState(false);
+  const closeSheet = useCallback(() => setSheet(null), []);
+
+  /** Link handler: on phones, open the sheet instead of following the anchor. */
+  const onPhone = (next: Sheet) => (event: React.MouseEvent) => {
+    if (!isPhone()) return;
+    event.preventDefault();
+    setSheet(next);
+  };
+
+  const openInList = (anchor: string) => {
+    setSheet(null);
+    setAllOpen(true);
+    // After the list is visible, let the existing hash handling open and scroll to the row.
+    window.setTimeout(() => {
+      if (window.location.hash === `#${anchor}`) window.location.hash = "";
+      window.location.hash = anchor;
+    }, 60);
+  };
+
+  useEffect(() => {
+    if (!allOpen) return;
+    const overflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setAllOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => {
+      document.body.style.overflow = overflow;
+      window.removeEventListener("keydown", onKey);
+    };
+  }, [allOpen]);
+
+  const slug = parts.find((entry) => entry.part === model.part)?.slug ?? model.part.toLowerCase();
 
   const total = model.inputs.length;
   const proven = model.inputs.filter((input) => input.proof === "proven").length;
@@ -89,6 +141,7 @@ export default function DeskShell({ model, parts, fileCount, children }: DeskShe
 
   return (
     <div className="desk">
+      <MobileBar parts={parts} part={model.part} steps={steps} />
       <Sidebar
         parts={parts}
         part={model.part}
@@ -145,9 +198,18 @@ export default function DeskShell({ model, parts, fileCount, children }: DeskShe
           hs={model.hs}
           hsChosen={hsChosen}
           hsChosenBy={hsChosenBy}
+          onReviewHs={onPhone({ kind: "hs" })}
+          onReviewField={(task: FieldTask) => onPhone({ kind: "field", task })}
         />
 
-        <InputsTable part={model.part} inputs={model.inputs} />
+        <InputsTable
+          part={model.part}
+          inputs={model.inputs}
+          onOpenInput={(key, anchor) => {
+            const material = evidence.materials.find((entry) => entry.key === key);
+            return material ? onPhone({ kind: "input", material, anchor }) : undefined;
+          }}
+        />
 
         {model.hs ? (
           <HsDecision
@@ -161,7 +223,29 @@ export default function DeskShell({ model, parts, fileCount, children }: DeskShe
 
         <ApprovalsLog entries={entries} />
 
-        <section className="evidence" id="evidence" aria-labelledby="evidence-title">
+        <button type="button" className="mobile-all" onClick={() => setAllOpen(true)}>
+          {t.mobile.allFields(model.summary.total)}
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true">
+            <path d="M9 6l6 6-6 6" />
+          </svg>
+        </button>
+
+        <section
+          className={allOpen ? "evidence evidence--open" : "evidence"}
+          id="evidence"
+          aria-labelledby="evidence-title"
+          {...(allOpen ? { role: "dialog", "aria-modal": true } : {})}
+        >
+          {allOpen ? (
+            <div className="evidence-bar">
+              <button type="button" className="esheet-back" aria-label={t.mobile.close} onClick={() => setAllOpen(false)}>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true">
+                  <path d="M15 18l-6-6 6-6" />
+                </svg>
+              </button>
+              <span className="esheet-title">{t.mobile.allFields(model.summary.total)}</span>
+            </div>
+          ) : null}
           <div className="evidence-head">
             <h2 className="evidence-title" id="evidence-title">
               {t.evidenceTitle(model.summary.total)}
@@ -171,7 +255,25 @@ export default function DeskShell({ model, parts, fileCount, children }: DeskShe
           </div>
           {children}
         </section>
+
+        <MobileFooter slug={slug} onShowTips={() => setTipStep(0)} />
       </main>
+
+      {sheet ? (
+        <EvidenceSheet
+          sheet={sheet}
+          evidence={evidence}
+          canDecide={canApprove}
+          hsChosen={hsChosen}
+          hsChosenBy={hsChosenBy}
+          onAccept={(code) => chooseHs(code)}
+          onUndo={() => chooseHs(null)}
+          onReject={rejectHs}
+          onClose={closeSheet}
+          onOpenInList={openInList}
+          hsAnchor={model.hs?.anchor ?? null}
+        />
+      ) : null}
     </div>
   );
 }

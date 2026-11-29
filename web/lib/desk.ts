@@ -7,7 +7,8 @@
  */
 
 import { anchorId, docTypeLabel, fileName, sectionRows } from "./format";
-import type { Group, Review, Row, Status, Summary } from "./types";
+import { orderSources } from "./passport";
+import type { Group, Review, Row, Source, Status, Summary } from "./types";
 
 export type Proof = "proven" | "gaps" | "none";
 
@@ -39,6 +40,8 @@ export interface FieldTask {
   status: Status;
   note: string;
   anchor: string;
+  /** Best source first: page scans with a highlighted region lead. */
+  sources: Source[];
 }
 
 export interface HsDoc {
@@ -169,6 +172,7 @@ export function buildDesk(review: Review): DeskModel {
           status: row.status,
           note: row.note,
           anchor,
+          sources: orderSources(row.sources),
         });
       } else if (row.status === "missing" && row.required) {
         otherMissing += 1;

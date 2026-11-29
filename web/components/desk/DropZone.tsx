@@ -59,12 +59,16 @@ export default function DropZone({ fileCount, generatedAt }: { fileCount: number
           </svg>
         </span>
         <span className="drop-text">
-          <span className="drop-title">{over ? t.dropActive : t.dropTitle}</span>
+          <span className="drop-title">
+            <span className="only-wide">{over ? t.dropActive : t.dropTitle}</span>
+            <span className="only-narrow">{t.mobile.addDocument}</span>
+          </span>
           <span className="drop-body">{t.dropBody}</span>
         </span>
         <span className="drop-actions">
           <label className="btn btn--accent" htmlFor={inputId}>
-            {t.choose}
+            <span className="only-wide">{t.choose}</span>
+            <span className="only-narrow">{t.mobile.uploadFile}</span>
           </label>
           <input
             ref={inputRef}
