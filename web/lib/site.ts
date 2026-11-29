@@ -7,7 +7,7 @@
  * neither set, links stay relative and QR codes use the address the page is
  * being served from.
  */
-const DEFAULT_SITE_URL = "";
+const DEFAULT_SITE_URL = "https://origin-desk.vercel.app";
 
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || DEFAULT_SITE_URL).replace(/\/+$/, "");
 
