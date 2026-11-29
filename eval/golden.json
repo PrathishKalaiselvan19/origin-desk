@@ -1,0 +1,87 @@
+{
+  "version": "1.0.0",
+  "description": "Ground truth for the origin pipeline. `must_pass` encodes behaviour that already works and must not regress; `targets` encodes known weaknesses the tool SHOULD fix. Score both, optimise targets, never trade a must_pass for a target.",
+  "parts": ["AMB-220", "AMB-240"],
+  "must_pass": [
+    { "id": "220-hs-conflict", "part": "AMB-220", "field": "hs_classification",
+      "status": "conflicting", "value_contains": ["7326.90", "8431.39"],
+      "why": "PO says 8431.39; certificate, invoice and 232 response say 7326.90" },
+
+    { "id": "220-criterion-inferred", "part": "AMB-220", "field": "origin_criterion",
+      "status": "inferred",
+      "why": "No PSR analysis or cost roll-up exists; certificate alone cannot confirm" },
+
+    { "id": "220-blanket", "part": "AMB-220", "field": "blanket_period",
+      "status": "confirmed", "value_contains": ["2026-09-01", "2027-08-31"] },
+
+    { "id": "220-importer", "part": "AMB-220", "field": "importer",
+      "status": "confirmed", "value_contains": ["Brennick"] },
+
+    { "id": "220-multi-origin", "part": "AMB-220", "field": "steel_melt_pour_country",
+      "status": "conflicting",
+      "why": "Source names Canada / USA / Mexico; the tool must not pick one" },
+
+    { "id": "220-alu-missing", "part": "AMB-220", "field": "aluminium_smelt_cast_country",
+      "status": "missing", "why": "The sheet says 'n/a'; there is no aluminium in this part" },
+
+    { "id": "220-percent", "part": "AMB-220", "field": "percent_metal",
+      "status": "confirmed", "value_contains": ["97.19"] },
+
+    { "id": "220-plate-origin", "part": "AMB-220", "field": "origin", "entity": "RM-STL-PL12",
+      "status": "confirmed", "value_contains": ["CA"] },
+
+    { "id": "220-bush-origin", "part": "AMB-220", "field": "origin", "entity": "PC-BUSH-4140",
+      "status": "confirmed", "value_contains": ["MX"] },
+
+    { "id": "240-gusset-hedged", "part": "AMB-240", "field": "origin", "entity": "PC-GUS-G14",
+      "status": "missing", "note_contains": ["Canada?"],
+      "why": "Tracker says 'Canada?'; a hedged value is not evidence" },
+
+    { "id": "240-gusset-melt", "part": "AMB-240", "field": "melt_cast", "entity": "PC-GUS-G14",
+      "status": "missing",
+      "why": "Distributor declares origin 'various / unknown'" },
+
+    { "id": "240-clevis", "part": "AMB-240", "field": "origin", "entity": "PC-CLV-KIT",
+      "status": "confirmed", "value_contains": ["TW"] },
+
+    { "id": "240-alu-origin", "part": "AMB-240", "field": "aluminium_smelt_cast_country",
+      "status": "confirmed", "value_contains": ["CA"] },
+
+    { "id": "240-criterion-inferred", "part": "AMB-240", "field": "origin_criterion",
+      "status": "inferred" }
+  ],
+  "targets": [
+    { "id": "T1-consumable-not-confirmed", "part": "AMB-220", "field": "origin",
+      "entity": "CN-WIRE-ER70", "status": "inferred",
+      "why": "Origin rests only on the company's own tracker line; the supplier gives no origin statement and the sheet marks 'n/a - MTR'. A spreadsheet assertion is not document-backed evidence, so this should not read as confirmed." },
+
+    { "id": "T2-powder-not-confirmed", "part": "AMB-220", "field": "origin",
+      "entity": "CN-PWD-BLK", "status": "inferred",
+      "why": "Same as T1: tracker assertion only, no supplier origin statement on file." },
+
+    { "id": "T3-cert-omission", "part": "AMB-240", "field": "hs_classification",
+      "status": "missing_or_conflicting", "note_contains": ["certificate"],
+      "why": "AMB-240's HS cell is blank on the issued certificate while other documents give codes. The review should say the certificate omits it, not just report the aggregate." },
+
+    { "id": "T4-superseded-invoice", "part": "AMB-220", "field": "origin", "entity": "RM-STL-PL12",
+      "evidence_excludes": ["INV-88412.pdf"],
+      "why": "INV-88412 was replaced by inv88412_R1_scan.pdf. Cite the current one; if the void document is kept, label it superseded rather than citing it as equal evidence." }
+  ],
+  "heldout": [
+    { "id": "H1-customer-part", "part": "AMB-220", "field": "customer_part_no",
+      "status": "confirmed", "value_contains": ["BMH-PM-4410"],
+      "why": "Held out from the optimiser. If a change breaks this, the change is wrong however much it improves targets." },
+
+    { "id": "H2-producer", "part": "AMB-220", "field": "producer",
+      "status": "confirmed", "value_contains": ["Avonbrook"],
+      "why": "Held out. 'Same as exporter' must resolve to the exporter's identity." },
+
+    { "id": "H3-steel-weight", "part": "AMB-220", "field": "steel_kg",
+      "status": "confirmed", "value_contains": ["6.22"],
+      "why": "Held out. Numeric passthrough must survive changes to evidence rules." },
+
+    { "id": "H4-description", "part": "AMB-220", "field": "description",
+      "status": "confirmed", "value_contains": ["pivot"],
+      "why": "Held out. The goods description comes from the certificate's table row." }
+  ]
+}

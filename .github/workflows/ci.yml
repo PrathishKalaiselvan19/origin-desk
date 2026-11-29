@@ -1,0 +1,48 @@
+name: verify
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: System dependencies (OCR + French data)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-fra
+          tesseract --version
+          tesseract --list-langs
+
+      - name: Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Unit tests
+        run: python -m pytest tests/ -q
+
+      # The referee. Fails the build if any must_pass assertion regresses.
+      # Targets are reported but do not gate the build — they are what an
+      # optimisation run is trying to improve.
+      - name: Score against the golden set
+        run: python tools/score.py --json
+
+      - name: Upload review artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: review-packages
+          path: |
+            artifacts/review-*.json
+          retention-days: 7

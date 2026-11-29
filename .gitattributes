@@ -1,0 +1,2 @@
+# Store and restore every file byte-for-byte (dataset PDFs/EDI must not be altered)
+* -text
