@@ -1,0 +1,106 @@
+/* Email draft modal. DESIGN_NOTES.md: white card, 1px --line-strong border, 4px
+   corners, orange title bar; a shadow only because it floats. */
+
+.draft {
+  width: min(600px, calc(100vw - 32px));
+  max-height: calc(100vh - 32px);
+  padding: 0;
+  border: 1px solid var(--line-strong);
+  border-radius: 4px;
+  background: var(--panel);
+  color: var(--ink);
+  box-shadow: 0 10px 28px rgba(34, 30, 51, 0.35);
+}
+
+.draft::backdrop {
+  background: rgba(34, 30, 51, 0.45);
+}
+
+.draft-card {
+  padding: 22px 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.draft-title {
+  margin: 0;
+  padding-left: 14px;
+  border-left: 4px solid var(--accent);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.draft-hint {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+
+.draft-label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.draft-field {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 4px;
+  background: var(--panel-2);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: normal;
+  text-transform: none;
+  color: var(--ink);
+}
+
+.draft-field:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 1px;
+}
+
+.draft-body {
+  resize: vertical;
+  min-height: 180px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.draft-status {
+  min-height: 1.2em;
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ok);
+}
+
+.draft-status--failed {
+  color: var(--bad);
+}
+
+.draft-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 699px) {
+  .draft-card {
+    padding: 18px 16px 16px;
+  }
+
+  .draft-actions .btn {
+    flex: 1 1 140px;
+  }
+}

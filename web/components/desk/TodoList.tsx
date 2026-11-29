@@ -1,7 +1,11 @@
 "use client";
 
+import { useState } from "react";
+
 import type { FieldTask, HsChoice, SupplierTask } from "@/lib/desk";
 import { missingItems, useLang } from "@/lib/i18n";
+
+import EmailDraft, { type Draft } from "./EmailDraft";
 
 interface TodoListProps {
   part: string;
@@ -15,10 +19,6 @@ interface TodoListProps {
   onReviewField?: (task: FieldTask) => (event: React.MouseEvent) => void;
 }
 
-function mailto(subject: string, body: string): string {
-  return `mailto:?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-}
-
 export default function TodoList({
   part,
   supplierTasks,
@@ -30,6 +30,7 @@ export default function TodoList({
   onReviewField,
 }: TodoListProps) {
   const { t, lang } = useLang();
+  const [draft, setDraft] = useState<Draft | null>(null);
   const open = supplierTasks.length + fieldTasks.length + (hs && !hsChosen ? 1 : 0);
   let first = true;
   const lead = () => {
@@ -59,9 +60,20 @@ export default function TodoList({
                 <span className="todo-title">{t.supplierTitle(task.supplier)}</span>
                 <span className="todo-detail">{t.supplierDetail(names, items)}</span>
               </span>
-              <a className="btn btn--primary" href={mailto(t.email.subject(part), t.email.body(task.supplier, part, lines))}>
+              <button
+                type="button"
+                className="btn btn--primary"
+                aria-haspopup="dialog"
+                onClick={() =>
+                  setDraft({
+                    supplier: task.supplier,
+                    subject: t.email.subject(part),
+                    body: t.email.body(task.supplier, part, lines),
+                  })
+                }
+              >
                 {t.draftEmail}
-              </a>
+              </button>
             </li>
           );
         })}
@@ -101,6 +113,8 @@ export default function TodoList({
           );
         })}
       </ul>
+
+      <EmailDraft draft={draft} onClose={() => setDraft(null)} />
     </section>
   );
 }
