@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product passport — AMB-230</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="./site.css">
+</head>
+<body>
+<div class="pp">
+  <header>
+    <div class="p1">
+      <span>Digital Product Passport</span>
+      <div class="lang" style="border:0;background:#3B3263;padding:2px">
+        <button aria-pressed="true" id="btn-en" style="background:#fff;color:#322A55;border-radius:3px;height:30px;padding:0 10px;font-weight:800;font-size:12px">EN</button>
+        <button aria-pressed="false" id="btn-fr" style="background:transparent;color:#D7D3EA;border-radius:3px;height:30px;padding:0 10px;font-weight:800;font-size:12px">FR</button>
+      </div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:4px">
+      <h2>TIG-welded aluminium sensor bracket</h2>
+      <span class="pmono">AMB-230 · Drawing Rev A · LH-SB-0230</span>
+    </div>
+    <span class="draft"><span class="d"></span><span id="draftbadge">Draft · — of — fields backed by documents</span></span>
+  </header>
+
+  <div class="body">
+    <section>
+      <h3 data-i18n="product">Product</h3>
+      <div class="row"><span>Maker</span><span class="val">Avonbrook Precision Works<small>Stratford, ON, Canada</small></span></div>
+      <div class="row"><span data-i18n="hs">HS code · suggested</span><span class="val mono">7616.99</span></div>
+      <div class="row"><span data-i18n="mass">Mass</span><span class="val" id="mass">—</span></div>
+      <div class="row"><span data-i18n="finish">Surface</span><span class="val" id="finish">—</span></div>
+    </section>
+
+    <section>
+      <h3 data-i18n="materials">Materials &amp; origin</h3>
+      <div id="materials"></div>
+    </section>
+
+    <section>
+      <h3 data-i18n="open">Open items — stated honestly</h3>
+      <div id="openitems"></div>
+    </section>
+
+    <div class="src-note">
+      <h3 style="margin:0;font-size:13px;color:#7A7590;text-transform:uppercase;letter-spacing:.05em" data-i18n="where">Where this comes from</h3>
+      <span style="font-size:14px;line-height:1.5" data-i18n="wherenote">Every value was read from a specific document in the maker's data room — the pass on file cites the file and page for each field.</span>
+      <span style="display:flex;gap:8px;align-items:center;font-size:13px;color:#5C5772">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#322A55" stroke-width="2"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/></svg>
+        <span data-i18n="ex">e.g. recycled content → Alumarel 6061-T6 datasheet (rev 2026-05, p1)</span>
+      </span>
+    </div>
+  </div>
+
+  <footer>
+    <span id="qr" style="width:64px;height:64px;flex:none;background:#fff;border:1px solid #DEDBE7"></span>
+    <span class="cap" id="qrtext">Data owned by Avonbrook · Draft, nothing signed off yet</span>
+  </footer>
+</div>
+<script src="./vend/qrcode.min.js"></script>
+<script src="./passport.js"></script>
+</body>
+</html>

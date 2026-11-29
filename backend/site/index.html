@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Origin Desk — trade paperwork, evidence-linked</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="./site.css">
+</head>
+<body>
+<div class="shell">
+
+  <aside>
+    <div class="logo"><span class="sq">OD.</span><b data-i18n="brand">Origin Desk</b></div>
+    <label class="sel"> <span data-i18n="product">Product</span>
+      <select id="partsel"></select>
+    </label>
+    <ol class="steps" id="steps"></ol>
+    <a class="passlink" href="./passport.html" id="passlink">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F0A63A" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 14v7h-6"/></svg>
+      <span data-i18n="preview">Preview product passport</span>
+    </a>
+    <div class="usercard"><span class="av">DU</span><div><b>Demo User</b><span data-i18n="role">Reviewer · approvals signed with name + time</span></div></div>
+  </aside>
+
+  <main>
+    <header class="pagehead">
+      <h1 id="qtitle">…</h1>
+      <div class="lang">
+        <button aria-pressed="true" id="btn-en">EN</button>
+        <button aria-pressed="false" id="btn-fr">FR</button>
+      </div>
+    </header>
+
+    <section class="dropzone" aria-label="Documents read">
+      <span class="tile">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#F0A63A" stroke-width="2"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg>
+      </span>
+      <span class="dtxt">
+        <b data-i18n="dz1">Documents read: <span class="mono" id="nfiles">193</span></b>
+        <span data-i18n="dz2">Invoices, mill certificates, POs, supplier declarations, EDI, emails, photos — PDF, Excel, Word. English or French. They stay in the company's folder; we only read them.</span>
+      </span>
+      <span class="dact">
+        <button class="choose" id="choose" data-i18n="choose">Drop documents here</button>
+        <span class="note" id="dzn" data-i18n="dz3">Live file ingest runs in the on-site demo — this page is the real analysis of the example data room.</span>
+      </span>
+    </section>
+
+    <section class="ancards" aria-label="Answer">
+      <div class="card ancard">
+        <span class="lbl" data-i18n="a1">Answer today</span>
+        <span class="pill bad" id="verdict">NOT YET</span>
+        <span class="subtle" id="verdictnote"></span>
+      </div>
+      <div class="card ancard" id="card-regional">
+        <span class="lbl"><span data-i18n="a2">North American content</span> <span style="color:#7A7590">· <span data-i18n="est">estimate</span></span></span>
+        <span class="big" id="regional">—</span>
+        <div class="bar" id="bar"></div>
+        <span class="subtle" data-i18n="a3">Orange share comes from inputs we can't prove yet (material cost only)</span>
+      </div>
+      <div class="card ancard" id="card-backed">
+        <span class="lbl" id="backed-label">Fields backed by documents</span>
+        <span class="big" id="backed">—</span>
+        <span class="subtle" id="backednote" data-i18n="a5">Every one links to the source file it was read from</span>
+      </div>
+    </section>
+
+    <section class="card" aria-label="To do">
+      <h2 id="todotitle">Your to-do</h2>
+      <div id="todos"></div>
+    </section>
+
+    <section class="card" aria-label="Inputs" id="inputs-sec">
+      <h2 id="inputstitle">What goes into this part</h2>
+      <div class="tblwrap"><table>
+        <thead><tr>
+          <th data-i18n="c1">Input</th><th data-i18n="c2">Supplier</th><th data-i18n="c3">Made in</th>
+          <th style="text-align:right;padding-right:20px" data-i18n="c4">Value (CAD)</th><th>Proof</th>
+        </tr></thead>
+        <tbody id="inputs"></tbody>
+      </table></div>
+    </section>
+
+    <section class="card hs" id="hs" aria-label="HS code">
+      <div class="hshead">
+        <h2>HS code · <span data-i18n="hs1">we suggest, you decide</span></h2>
+        <span class="note" id="hsdocs"></span>
+      </div>
+      <div class="opts" id="hsopts"></div>
+      <div class="hsbtns">
+        <button class="filled" id="hs-confirm"></button>
+        <button class="outline" id="hs-other" style="display:none"></button>
+        <span class="note" data-i18n="hs2">Not a customs ruling. Your choice is saved with your name.</span>
+        <span class="decided" id="hs-done" style="display:none"></span>
+      </div>
+    </section>
+
+    <section class="card" aria-label="Approvals" id="approvals-sec">
+      <h2 data-i18n="ap1">Approvals log</h2>
+      <div id="approvals"></div>
+    </section>
+
+    <footer class="site">
+      <span data-i18n="f1">Built at K-Dub Hacks 2026 · Track 2 · Manufacturing AI.</span>
+      <span data-i18n="f2">Example company and documents are fictional; values are pipeline output pending human verification.</span>
+      <a href="https://github.com/Jacob-Freij/avonbrook-track2">GitHub repo</a>
+    </footer>
+  </main>
+</div>
+<script src="./desk.js"></script>
+</body>
+</html>
