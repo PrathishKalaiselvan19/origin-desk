@@ -1,0 +1,153 @@
+/* "Things that don't add up" card. Uses the shared tokens; adds no global rules. */
+
+.mismatch-intro {
+  margin: 0;
+  padding: 12px 20px 0;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+
+.mismatch-list {
+  list-style: none;
+  margin: 0;
+  padding: 4px 0 0;
+}
+
+.mismatch-item {
+  padding: 14px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mismatch-item + .mismatch-item {
+  border-top: 1px solid var(--line);
+}
+
+.mismatch-head {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+}
+
+.mismatch-sev {
+  flex: none;
+  padding: 2px 8px;
+  border-radius: 4px;
+  border: 1px solid;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+}
+
+/* Severity: high = --bad, medium = --warn, low = --none. The word carries it too. */
+.mismatch-sev--high {
+  color: var(--bad);
+  background: var(--bad-bg);
+  border-color: var(--bad-line);
+}
+
+.mismatch-sev--medium {
+  color: var(--warn);
+  background: var(--warn-bg);
+  border-color: var(--warn-line);
+}
+
+.mismatch-sev--low {
+  color: var(--none);
+  background: var(--none-bg);
+  border-color: var(--none-line);
+}
+
+.mismatch-title {
+  margin: 0;
+  flex: 1 1 260px;
+  min-width: 0;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.mismatch-part {
+  flex: none;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--brand);
+  background: #f6f4fc;
+  border: 1px solid var(--line-strong);
+  border-radius: 4px;
+  padding: 2px 8px;
+}
+
+.mismatch-finding {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink-2);
+  overflow-wrap: anywhere;
+}
+
+.mismatch-sources {
+  margin: 2px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+}
+
+.mismatch-sources-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.mismatch-file {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--ink);
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 1px 6px;
+  overflow-wrap: anywhere;
+}
+
+/* Phones stack the page with `order` (mobile.css); sit right after the to-do list. */
+@media (max-width: 699px) {
+  .mismatch {
+    order: 3;
+  }
+}
+
+/* Long findings: 3 lines, then "Show more". */
+.mismatch-finding--clamped {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+}
+
+.mismatch-more {
+  align-self: flex-start;
+  margin-top: -2px;
+  padding: 2px 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--brand);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.mismatch-more:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+  border-radius: 2px;
+}

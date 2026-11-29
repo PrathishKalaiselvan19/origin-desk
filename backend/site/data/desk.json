@@ -1,0 +1,442 @@
+{
+ "generated_utc": "2026-11-29T16:57:30+00:00",
+ "files_read": 193,
+ "parts": {
+  "AMB-220": {
+   "part": "AMB-220",
+   "name": "Heavy steel pivot mounting assembly",
+   "customer": "Brennick Material Handling Inc.",
+   "verdict": "NOT YET",
+   "inputs": [
+    {
+     "input": "RM-STL-PL12",
+     "description": "Steel plate 12 mm, CSA G40.21 44W",
+     "supplier": "Ridgeharbour",
+     "made_in": "Canada",
+     "ext_cost_cad": 5.62,
+     "proof": "Proven",
+     "tone": "ok",
+     "evidence": [
+      "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-220",
+      "03_Purchasing/Ridgeharbour/INV-88412.pdf",
+      "03_Purchasing/Ridgeharbour/MTR_Heat_418822_plate.pdf"
+     ]
+    },
+    {
+     "input": "RM-STL-TB50",
+     "description": "Steel square tube 50 x 50 x 4.8 mm, A500",
+     "supplier": "Ridgeharbour",
+     "made_in": "USA",
+     "ext_cost_cad": 4.09,
+     "proof": "Proven",
+     "tone": "ok",
+     "evidence": [
+      "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-220",
+      "03_Purchasing/Ridgeharbour/INV-88412.pdf",
+      "03_Purchasing/Ridgeharbour/MTR_B71204_tube.pdf"
+     ]
+    },
+    {
+     "input": "PC-BUSH-4140",
+     "description": "Machined pivot bushing, 4140 steel, hardened",
+     "supplier": "Valdora",
+     "made_in": "Mexico",
+     "ext_cost_cad": 39.2,
+     "proof": "Proven",
+     "tone": "ok",
+     "evidence": [
+      "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-220",
+      "03_Purchasing/Valdora/Valdora_CUSMA_Certification_2026.pdf"
+     ]
+    },
+    {
+     "input": "HW-M12-BOLT",
+     "description": "Hex bolt M12x40 cl 8.8 zinc + nut",
+     "supplier": "Kestwood",
+     "made_in": "USA",
+     "ext_cost_cad": 3.72,
+     "proof": "Proven",
+     "tone": "ok",
+     "evidence": [
+      "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-220",
+      "03_Purchasing/Kestwood/Kestwood_CUSMA_Certification_2026.pdf"
+     ]
+    },
+    {
+     "input": "HW-GRS-FIT",
+     "description": "Grease fitting 1/8 NPT",
+     "supplier": "Kestwood",
+     "made_in": "USA",
+     "ext_cost_cad": 1.52,
+     "proof": "Proven",
+     "tone": "ok",
+     "evidence": [
+      "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-220",
+      "03_Purchasing/Kestwood/Kestwood_CUSMA_Certification_2026.pdf"
+     ]
+    },
+    {
+     "input": "CN-WIRE-ER70",
+     "description": "MIG wire ER70S-6 (consumable)",
+     "supplier": "Quillmont",
+     "made_in": "USA",
+     "ext_cost_cad": 0.61,
+     "proof": "Missing",
+     "tone": "bad",
+     "evidence": [
+      "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-220"
+     ]
+    },
+    {
+     "input": "CN-PWD-BLK",
+     "description": "Polyester powder coat, black (consumable)",
+     "supplier": "Quillmont",
+     "made_in": "Canada",
+     "ext_cost_cad": 2.07,
+     "proof": "Missing",
+     "tone": "bad",
+     "evidence": [
+      "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-220"
+     ]
+    }
+   ],
+   "proven": {
+    "x": 5,
+    "y": 7
+   },
+   "regional_pct": 100,
+   "material_total_cad": 56.83,
+   "split": {
+    "CA": 7.69,
+    "US": 9.94,
+    "MX": 39.2
+   },
+   "todos": [
+    {
+     "title": "Get origin proof from Quillmont",
+     "sub": "Consumables (powder coat, weld wire) have no supplier declaration on file.",
+     "tag": "medium"
+    },
+    {
+     "title": "Confirm the HS code",
+     "sub": "Your documents use two different codes. We suggest one below - you decide.",
+     "tag": "high"
+    },
+    {
+     "title": "Sync the ERP with engineering Rev C",
+     "sub": "The ERP BOM export still lists the old bolt; certify from engineering data, not the ERP.",
+     "tag": "medium"
+    }
+   ],
+   "hs": {
+    "options": [
+     {
+      "code": "7326.90",
+      "suggested": true,
+      "desc": "Other articles of iron or steel. Fits welded, powder-coated mounts sold on their own.",
+      "used_in": "certification APW-CUSMA-2026-01 \u00b7 engineering costing \u00b7 Wen's HS notes"
+     },
+     {
+      "code": "8431.39",
+      "suggested": false,
+      "desc": "Parts of lifting and handling machinery. Only fits if the mount is made solely for the customer's machine.",
+      "used_in": "Brennick purchase order 4500012877 \u00b7 EDI 850"
+     }
+    ],
+    "docs_checked": 5
+   }
+  },
+  "AMB-240": {
+   "part": "AMB-240",
+   "name": "Hybrid steel/aluminium isolated equipment mount",
+   "customer": "Brennick Material Handling Inc.",
+   "verdict": "NOT YET",
+   "inputs": [
+    {
+     "input": "RM-STL-PL12",
+     "description": "Steel plate 12 mm, CSA G40.21 44W",
+     "supplier": "Ridgeharbour",
+     "made_in": "Canada",
+     "ext_cost_cad": 4.59,
+     "proof": "Proven",
+     "tone": "ok",
+     "evidence": [
+      "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-240",
+      "03_Purchasing/Ridgeharbour/INV-88412.pdf",
+      "03_Purchasing/Ridgeharbour/MTR_Heat_418822_plate.pdf"
+     ]
+    },
+    {
+     "input": "RM-STL-TB50",
+     "description": "Steel square tube 50 x 50 x 4.8 mm, A500",
+     "supplier": "Ridgeharbour",
+     "made_in": "USA",
+     "ext_cost_cad": 3.51,
+     "proof": "Proven",
+     "tone": "ok",
+     "evidence": [
+      "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-240",
+      "03_Purchasing/Ridgeharbour/INV-88412.pdf",
+      "03_Purchasing/Ridgeharbour/MTR_B71204_tube.pdf"
+     ]
+    },
+    {
+     "input": "PC-GUS-G14",
+     "description": "Stamped steel gusset G14 (sub-bracket)",
+     "supplier": "Bayline",
+     "made_in": "Unknown",
+     "ext_cost_cad": 28.0,
+     "proof": "Not proven",
+     "tone": "bad",
+     "evidence": [
+      "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-240",
+      "03_Purchasing/Bayline/Bayline_Supplier_Declaration_May2026.pdf",
+      "03_Purchasing/Bayline/Bayline_Supplier_Declaration_May2026.pdf#refuses"
+     ]
+    },
+    {
+     "input": "RM-AL-PL6061",
+     "description": "T\u00f4le/plaque aluminium 6061-T651 6 mm",
+     "supplier": "Alumarel",
+     "made_in": "Canada (Qu\u00e9bec)",
+     "ext_cost_cad": 4.59,
+     "proof": "Proven",
+     "tone": "ok",
+     "evidence": [
+      "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-240",
+      "03_Purchasing/Alumarel_FR/Fiche_technique_6061-T6_rev2026-05.pdf",
+      "03_Purchasing/Alumarel_FR/Facture_FA-26-0418.pdf"
+     ]
+    },
+    {
+     "input": "PC-CLV-KIT",
+     "description": "Stainless clevis pin + R-clip kit",
+     "supplier": "Jorvantek",
+     "made_in": "Taiwan",
+     "ext_cost_cad": 13.6,
+     "proof": "Not proven",
+     "tone": "bad",
+     "evidence": [
+      "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-240",
+      "03_Purchasing/Jorvantek/RE_Quote_clevis_kits.eml",
+      "03_Purchasing/Ridgeharbour/MTR_2K4417_304_SS.jpg"
+     ]
+    },
+    {
+     "input": "PC-ISO-PAD",
+     "description": "Rubber-metal isolator pad M10",
+     "supplier": "Jorvantek",
+     "made_in": "Taiwan",
+     "ext_cost_cad": 12.6,
+     "proof": "Not proven",
+     "tone": "bad",
+     "evidence": [
+      "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-240",
+      "03_Purchasing/Jorvantek/RE_Quote_clevis_kits.eml"
+     ]
+    },
+    {
+     "input": "HW-M10-BOLT",
+     "description": "Hex bolt M10x30 cl 8.8 zinc + nut",
+     "supplier": "Kestwood",
+     "made_in": "USA",
+     "ext_cost_cad": 3.52,
+     "proof": "Proven",
+     "tone": "ok",
+     "evidence": [
+      "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-240",
+      "03_Purchasing/Kestwood/Kestwood_CUSMA_Certification_2026.pdf"
+     ]
+    },
+    {
+     "input": "CN-WIRE-ER70",
+     "description": "MIG wire ER70S-6 (consumable)",
+     "supplier": "Quillmont",
+     "made_in": "USA",
+     "ext_cost_cad": 0.57,
+     "proof": "Missing",
+     "tone": "bad",
+     "evidence": [
+      "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-240"
+     ]
+    },
+    {
+     "input": "CN-PWD-BLK",
+     "description": "Polyester powder coat, black (consumable)",
+     "supplier": "Quillmont",
+     "made_in": "Canada",
+     "ext_cost_cad": 1.84,
+     "proof": "Missing",
+     "tone": "bad",
+     "evidence": [
+      "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-240"
+     ]
+    }
+   ],
+   "proven": {
+    "x": 4,
+    "y": 9
+   },
+   "regional_pct": 26,
+   "material_total_cad": 72.82,
+   "split": {
+    "CA": 11.02,
+    "US": 7.6,
+    "unknown": 28.0,
+    "nonregional": 26.2
+   },
+   "todos": [
+    {
+     "title": "Confirm the HS code",
+     "sub": "Your documents use two different codes. We suggest one below - you decide.",
+     "tag": "high"
+    },
+    {
+     "title": "Get origin proof from Bayline",
+     "sub": "The distributor refuses to certify the gusset's origin (stock, multiple sources).",
+     "tag": "high"
+    },
+    {
+     "title": "Decide how the Taiwan parts are treated",
+     "sub": "Clevis kits and isolator pads are non-CUSMA inputs; the tariff-shift argument is a judgment call.",
+     "tag": "high"
+    },
+    {
+     "title": "Ask Alumarel for their renewal plan",
+     "sub": "Your main aluminium supplier's ISO renewal is postponed - qualification risk on both tracks.",
+     "tag": "medium"
+    }
+   ],
+   "hs": {
+    "options": [
+     {
+      "code": "7326.90",
+      "suggested": true,
+      "desc": "Other articles of iron or steel. Fits welded, powder-coated mounts sold on their own.",
+      "used_in": "certification APW-CUSMA-2026-01 \u00b7 engineering costing \u00b7 Wen's HS notes"
+     },
+     {
+      "code": "8431.39",
+      "suggested": false,
+      "desc": "Parts of lifting and handling machinery. Only fits if the mount is made solely for the customer's machine.",
+      "used_in": "Brennick purchase order 4500012877 \u00b7 EDI 850"
+     }
+    ],
+    "docs_checked": 5
+   }
+  },
+  "AMB-230": {
+   "part": "AMB-230",
+   "name": "TIG-welded aluminium sensor bracket",
+   "customer": "Lindqvist & Haag Industriebedarf GmbH (Bremen, Germany)",
+   "verdict": "NOT YET",
+   "is_dpp": true,
+   "dpp": {
+    "backed": 9,
+    "fields": 14,
+    "buyer": "Lindqvist & Haag Industriebedarf GmbH",
+    "order": "LH-BE-2026-0311 (400 units)"
+   },
+   "todos": [
+    {
+     "title": "Fix the passport mass value",
+     "sub": "draft says 1.24 kg but spec sheet + engineering BOM say 1.42 kg",
+     "tag": "high"
+    },
+    {
+     "title": "Get lot-level recycled content",
+     "sub": "The buyer rejected the typical 30% - they want values for the actual aluminium lots, with the supplier's document.",
+     "tag": "medium"
+    },
+    {
+     "title": "Confirm the carbon method with the supplier",
+     "sub": "Per-unit value is derived (factor x mass); the buyer asks for methodology and source.",
+     "tag": "medium"
+    },
+    {
+     "title": "Find where the metal was cast",
+     "sub": "Requires the French datasheet from Alumarel - queued for the FR pass, not dropped.",
+     "tag": "medium"
+    },
+    {
+     "title": "Request the substances-of-concern declaration",
+     "sub": "Ask Alumarel for the formal declaration.",
+     "tag": "high"
+    },
+    {
+     "title": "Tie the order to its lots",
+     "sub": "Connect the 400-unit order to traveller and receiving-log lots (OCR'd in the live demo).",
+     "tag": "high"
+    }
+   ],
+   "hs": {
+    "options": [
+     {
+      "code": "7616.99",
+      "suggested": true,
+      "desc": "Other articles of aluminium. Fits a welded aluminium bracket sold on its own.",
+      "used_in": "engineering spec sheet \u00b7 costing workbook"
+     }
+    ],
+    "docs_checked": 3
+   },
+   "inputs": [
+    {
+     "input": "RM-AL-ANG6061",
+     "description": "Corni\u00e8re aluminium 6061-T6 50x50x6 (extrusion)",
+     "supplier": "Alumarel",
+     "made_in": "Canada (Qu\u00e9bec)",
+     "ext_cost_cad": 6.55,
+     "proof": "Proven",
+     "tone": "ok",
+     "evidence": [
+      "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-230"
+     ]
+    },
+    {
+     "input": "RM-AL-PL6061",
+     "description": "T\u00f4le/plaque aluminium 6061-T651 6 mm",
+     "supplier": "Alumarel",
+     "made_in": "Canada (Qu\u00e9bec)",
+     "ext_cost_cad": 3.48,
+     "proof": "Proven",
+     "tone": "ok",
+     "evidence": [
+      "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-230"
+     ]
+    },
+    {
+     "input": "HW-M6-SS",
+     "description": "Stainless socket screw M6x16 A2",
+     "supplier": "Jorvantek",
+     "made_in": "Taiwan",
+     "ext_cost_cad": 1.52,
+     "proof": "Not proven",
+     "tone": "bad",
+     "evidence": [
+      "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-230"
+     ]
+    },
+    {
+     "input": "CN-WIRE-4043",
+     "description": "TIG rod ER4043 (consumable)",
+     "supplier": "Quillmont",
+     "made_in": "USA",
+     "ext_cost_cad": 0.44,
+     "proof": "Not proven",
+     "tone": "bad",
+     "evidence": [
+      "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-230"
+     ]
+    }
+   ],
+   "proven": {
+    "x": 9,
+    "y": 14
+   },
+   "regional_pct": null
+  }
+ },
+ "hs_conflict_note": "Two codes appear across your documents. We suggest, you decide - it is not a customs ruling.",
+ "approvals": []
+}

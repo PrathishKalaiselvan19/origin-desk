@@ -1,0 +1,8 @@
+openpyxl
+pdfplumber
+python-docx
+requests
+qrcode
+pillow
+flask
+pypdfium2

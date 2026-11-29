@@ -1,0 +1,170 @@
+{
+ "part": "AMB-230",
+ "buyer": "Lindqvist & Haag Industriebedarf GmbH",
+ "order": "LH-BE-2026-0311 (400 units)",
+ "fields": [
+  {
+   "field": "Product identifiers",
+   "value": "AMB-230 / LH-SB-0230 / Drawing AMB-230-D01 Rev A (2026-05-04)",
+   "sources": [
+    "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#Summary",
+    "04_Engineering/Specs/AMB-230_Product_Spec_Sheet.pdf",
+    "02_Sales/LindqvistHaag/LH-BE-2026-0311.pdf"
+   ],
+   "status": "done",
+   "computed": false,
+   "note": null
+  },
+  {
+   "field": "Manufacturer",
+   "value": "Avonbrook Precision Works (Example) Inc., 77 Millrace Industrial Road, Stratford ON N5A 9Z9, Canada",
+   "sources": [
+    "01_Company/Profile/Avonbrook_Company_Profile_2026.pdf"
+   ],
+   "status": "done",
+   "computed": false,
+   "note": null
+  },
+  {
+   "field": "Material composition (% by mass)",
+   "value": [
+    {
+     "alloy": "6061-T6 angle 50x50x6",
+     "kg": 0.95,
+     "pct": 66.9
+    },
+    {
+     "alloy": "6061-T651 plate 6mm",
+     "kg": 0.47,
+     "pct": 33.1
+    }
+   ],
+   "sources": [
+    "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-230"
+   ],
+   "status": "done",
+   "computed": true,
+   "note": "computed from BOM quantities over aluminium mass"
+  },
+  {
+   "field": "Total net mass",
+   "value": {
+    "kg": 1.42
+   },
+   "sources": [
+    "04_Engineering/Specs/AMB-230_Product_Spec_Sheet.pdf",
+    "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-230"
+   ],
+   "status": "done",
+   "computed": false,
+   "note": "draft says 1.24 kg but spec sheet + engineering BOM say 1.42 kg"
+  },
+  {
+   "field": "Other materials",
+   "value": "4 x M6x16 A2 stainless screws (Jorvantek, Taiwan), ER4043 filler",
+   "sources": [
+    "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-230",
+    "03_Purchasing/Jorvantek/RE_Quote_clevis_kits.eml"
+   ],
+   "status": "done",
+   "computed": false,
+   "note": null
+  },
+  {
+   "field": "Recycled content",
+   "value": "~30% (typical value from supplier datasheet)",
+   "sources": [
+    "03_Purchasing/Alumarel_FR/Fiche_technique_6061-T6_rev2026-05.pdf",
+    "02_Sales/LindqvistHaag/RE_DPP_data_lot_level_followup.eml"
+   ],
+   "status": "needs lot-level values",
+   "computed": false,
+   "note": "EU buyer explicitly rejected the typical value on 2026-10-21; needs the actual lots"
+  },
+  {
+   "field": "Carbon footprint",
+   "value": {
+    "kg_co2e_per_unit": 2.98,
+    "factor": 2.1,
+    "method": "factor x net mass"
+   },
+   "sources": [
+    "03_Purchasing/Alumarel_FR/Fiche_technique_6061-T6_rev2026-05.pdf",
+    "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-230"
+   ],
+   "status": "derived - methodology per fiche technique",
+   "computed": true,
+   "note": null
+  },
+  {
+   "field": "Origin & metal traceability",
+   "value": "Manufactured in Stratford ON; aluminium from Alumarel inc., Saint-Hyacinthe (Québec); cast country: pending FR datasheet extraction",
+   "sources": [
+    "04_Engineering/BOMs/AMB_Series_Engineering_BOMs_2026.xlsx#AMB-230",
+    "03_Purchasing/Alumarel_FR/Fiche_technique_6061-T6_rev2026-05.pdf"
+   ],
+   "status": "cast country deferred (FR datasheet)",
+   "computed": false,
+   "note": null
+  },
+  {
+   "field": "Management system certifications",
+   "value": "ISO 9001: in progress; W47-1 company welding certificate: HELD",
+   "sources": [
+    "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+    "01_Company/Prequal_Certs/WCA_W47-1_Company_Certificate_2026.pdf"
+   ],
+   "status": "done",
+   "computed": false,
+   "note": "[TBD] in Paul's draft - the welding certificate was in the room all along"
+  },
+  {
+   "field": "Substances of concern",
+   "value": "declaration pending from Alumarel",
+   "sources": [],
+   "status": "open",
+   "computed": false,
+   "note": null
+  },
+  {
+   "field": "Repair / disassembly",
+   "value": "4x M6 screws removable (hex key); welded body not separable",
+   "sources": [
+    "05_Trade/EU_DPP/DPP_Data_Draft_AMB-230_Paul.xlsx#row20"
+   ],
+   "status": "done",
+   "computed": false,
+   "note": null
+  },
+  {
+   "field": "End-of-life recyclability",
+   "value": "aluminium 6061 fully recyclable",
+   "sources": [
+    "04_Engineering/Specs/AMB-230_Product_Spec_Sheet.pdf"
+   ],
+   "status": "done",
+   "computed": false,
+   "note": null
+  },
+  {
+   "field": "Lot / batch reference",
+   "value": "tie to traveller J-26-0412 + receiving log Sep 2026",
+   "sources": [
+    "ty/Records/Inspection/Traveller_J-26-0412.jpg",
+    "ty/Records/Inspection/receiving_log_2026.xlsx"
+   ],
+   "status": "open",
+   "computed": false,
+   "note": null
+  },
+  {
+   "field": "Supporting evidence links",
+   "value": "every field above links to its source document",
+   "sources": [],
+   "status": "done",
+   "computed": false,
+   "note": null
+  }
+ ],
+ "mass_conflict": "draft says 1.24 kg but spec sheet + engineering BOM say 1.42 kg"
+}
